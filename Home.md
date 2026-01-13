@@ -2,3 +2,4 @@
 
 ## Week 1 
 
+[Lab 1.1 Routing and DMZ](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-1.1-Routing-and-DMZ)
