@@ -208,6 +208,11 @@ From rw01, use a SSH session to login to web01, from that SSH session login to l
 
 <img width="569" height="265" alt="{251E6994-466A-466A-9086-D8ABEB779260}" src="https://github.com/user-attachments/assets/48bf648b-a3f3-4f54-adac-5f9bf68519b7" />
 
+# Deliverable 11 
+
+<img width="1536" height="1024" alt="network diagram" src="https://github.com/user-attachments/assets/ae6b8282-4e9a-48a8-bb08-0af1d570e808" />
+
+
 
 
 
