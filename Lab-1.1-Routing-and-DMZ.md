@@ -21,6 +21,8 @@ Set your DMZ and LAN interfaces to the common IP addresses shown in the spreadsh
 
 ## **Deliverable 2.  Successfully ping google.com and provide a screenshot similar to the one below.**
 
+<img width="721" height="305" alt="image" src="https://github.com/user-attachments/assets/0ff0608f-e22c-473c-a1fa-9dffa7455427" />
+
 # Configuring WEB01
 
 Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP Address of 172.16.50.3/29.  Ensure web01’s network adapter is on the SEC350-DMZ Network.
@@ -29,7 +31,7 @@ Web01 is a Rocky Web Server that should be placed on the DMZ Network with the IP
 
 You should recall how to set an IP address and hostname in Rocky Linux (SYS 255), so this process should be rather familiar.  Remember: the DMZ is a /29, and not a /24.
 
-<img width="600" height="509" alt="{5F5DFCA0-AD1A-448B-8E51-902DD4A17799}" src="https://github.com/user-attachments/assets/fc6046b7-cdf5-465a-a8ed-a6d12fbbb607" />
+<img width="602" height="555" alt="image" src="https://github.com/user-attachments/assets/bbcacd85-e9e0-45d1-b291-be783a8fd09d" />
 
 Add a sudo user called "yourname" (What was Rocky’s power group again?)
 
