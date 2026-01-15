@@ -61,6 +61,7 @@ You will need to set the IP/Netmask, Gateway, DNS Servers and Automatically conn
 
 ## **Deliverable 3:  Provide a screenshot of a successful ping from web01 to 8.8.8.8 followed by a failed DNS lookup for google.com.**
 
+<img width="578" height="193" alt="image" src="https://github.com/user-attachments/assets/475242cd-a072-4446-afcc-9d0a480f7d4d" />
 
 <img width="507" height="172" alt="{DA3F98EB-83B9-4E2C-B44C-279F507D2249}" src="https://github.com/user-attachments/assets/22f78957-1705-4b2e-bd4d-caa95c63c4af" />
 
