@@ -1,5 +1,13 @@
 # Welcome to the SEC-350-01 
 
+# SEC350-S26-IP Assignments
+
+<img width="1708" height="152" alt="{D2FB9487-6A98-4778-8ADC-8BDEEBEEA32A}" src="https://github.com/user-attachments/assets/d20057a5-f442-49a9-bc38-6b71961894ed" />
+
+# Routing and DMZ Architecture 
+
+<img width="627" height="593" alt="{72ADA493-0312-4542-B584-E3FB875CF7DF}" src="https://github.com/user-attachments/assets/fd5ac552-aa57-4ab9-8d20-3eb99c2b0ed4" />
+
 ## Week 1 
 
 [Lab 1.1 Routing and DMZ](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-1.1-Routing-and-DMZ)
@@ -11,4 +19,6 @@
 [Vyos Commands](https://github.com/JosephMayfield/SEC-350-01/wiki/Vyos-Commands)
 
 ## Week 2 
+
+
 
