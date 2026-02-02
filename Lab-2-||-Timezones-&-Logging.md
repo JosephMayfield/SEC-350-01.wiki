@@ -202,6 +202,45 @@ Copy
 **Deliverable 4.  Using a Chrome remote desktop session on mgmt01, ssh into your log01's named user account, similar to the screenshot below. Provide a screenshot that shows your CRD session as well as your SSH login.**
 
 
+# 3.0 log01: Log Organization
+
+<img width="623" height="107" alt="image" src="https://github.com/user-attachments/assets/82a53dc0-9606-4987-af18-c497626fe3aa" />
+
+We are going to back out of our changes from earlier in the lab to the main /etc/rsyslog.conf file on log01 and make a custom "drop-in" configuration file for sec350.  
+
+<img width="595" height="189" alt="image" src="https://github.com/user-attachments/assets/a5cbd56f-48de-4ad7-b22e-954f060e727b" />
+
+# 3.1 Custom rsyslog drop-in file
+
+Manually typing this file is no fun, If you have figured out how to achieve full on copy paste that is the way to go. Curl this github [URL](https://raw.githubusercontent.com/gmcyber/sec350-share/main/03-sec350.conf) (instead of manually entering its syntax), and make sure its file extension is .conf. Wget also works.
+
+The config file should be saved to /etc/rsyslog.d
+
+This configuration file (03-sec350.conf) will dynamically create and name files based upon hostname, date and process name. Input over udp 514 is associated with the RemoteDevice ruleset, which in turn uses the dynamic template configuration called “DynFile”.
+
+# 3.2 Restart rsyslog and test
+
+Restart the rsyslog service on log01(1), and repeat your tests from the first logging lab  by using logger on web01 (2)
+
+<img width="788" height="345" alt="image" src="https://github.com/user-attachments/assets/e59611e9-b4f0-4017-83b6-8a2e83880dd8" />
+
+<img width="559" height="21" alt="image" src="https://github.com/user-attachments/assets/1d658cc9-6cf6-4819-aec1-c6138690604b" />
+
+**Deliverable 5.  Provide a screenshot that shows steps 3 and 4 from above.**
+
+# 4.0 Web01: Logging Authorization Events
+
+Modify the rsyslog client configuration on **web01** so that authentication events are forwarded to our log server.  **(NOTE: check your Tech Journal for web01’s client config file)**
+
+Make sure to restart the rsyslog service on web01.  
+
+**Reminder.  This config file entry goes on web01 not log01. **
+
+(If you botch this, you will set up a “logging loop” that will rather quickly fill up log01's hard drive.)
+
+
+
+
 
 
 
