@@ -104,7 +104,7 @@ mgmt01 is an xubuntu system that will be used to simplify remote management, giv
 2. give it the appropriate IP address
 3. change the default password (if you like living dangerously), and create a named administrative user.
 
-<img width="614" height="387" alt="image" src="https://github.com/user-attachments/assets/4d7b7a4a-8f66-47f8-b34a-3691af9cf264" />
+<img width="727" height="478" alt="{F80C677A-B7C2-447E-9F5B-2A8E1DFC48C8}" src="https://github.com/user-attachments/assets/8ac4f910-e365-4fbb-8511-00d13d1f74d5" />
 
 <img width="402" height="116" alt="image" src="https://github.com/user-attachments/assets/bcfe3be8-94a2-49a7-b6df-bb8df5c6c04c" />
 
