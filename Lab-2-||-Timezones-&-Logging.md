@@ -60,8 +60,6 @@ If the line looks slightly different but contains **TraditionalFileFormat**, com
 
 You should see this:
 
-<img width="735" height="475" alt="{787BA1BE-48E6-4684-879A-4C72D6ADE13E}" src="https://github.com/user-attachments/assets/b2df3dcb-c5c5-4ad6-96a6-e0ae7a11aff0" />
-
 <img width="558" height="78" alt="image" src="https://github.com/user-attachments/assets/5bd959e2-0045-46df-8b01-50732d3adc34" />
 
 **Deliverable 1.  Provide a screenshot similar to the one below that shows increased fidelity as well as timezone/offset information on rw01.** 
