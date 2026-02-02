@@ -120,7 +120,90 @@ Then sign back in with new user and password
 
 4. Note:  Remember that NAT source rule for DMZ?  
 * * You need to do something similar for the LAN.  Also, make sure to add additional DNS forwarding entries to take in account the new listening address as well as the allowed ip addresses for the LAN.
-5. Install Chrome Remote Desktop (CRD) on mgmt01.  
+
+Go to fw01:
+
+`Configure`
+
+**Set the NAT source rule for the LAN**
+
+`set nat source rule 20 description "LAN to WAN"`
+
+`set nat source rule 20 outbound-interface name eth0`
+
+`set nat source rule 20 source address 172.16.150.0/24`
+
+`set nat source rule 20 translation address masquerade`
+
+`commit`
+
+`save`
+
+`exit`
+
+Then:
+
+`show nat source rules`
+
+You should see:
+
+<img width="709" height="83" alt="{E866CB10-6BCC-4936-87E2-CB9D8FD45DBB}" src="https://github.com/user-attachments/assets/4e5647bc-35fc-43b2-ad67-76b13a4fc6b3" />
+
+**Set DNS forwarding for the LAN**
+
+`set service dns forwarding listen-address 172.16.150.2`
+
+`set service dns forwarding allow-from 172.16.150.0/24`
+
+`set service dns forwarding name-server 8.8.8.8`
+
+`set service dns forwarding name-server 1.1.1.1`
+
+`commit`
+
+`save`
+
+`exit`
+
+Then: 
+
+`configure`
+
+`show service dns forwarding.`
+
+`exit`
+
+You should see: 
+
+<img width="414" height="167" alt="{6ED32ECA-00B3-48F2-AE47-7815505E1CF8}" src="https://github.com/user-attachments/assets/c6ac800d-8e2f-4335-a8d0-ddaf9b6defb8" />
+
+5. Install Chrome Remote Desktop (CRD) on mgmt01. 
+
+On your host machine, **NOT** the VM
+
+Go to here: 
+
+<img width="241" height="37" alt="{4B645BAE-3049-4DD8-B1D6-8F21E65FE572}" src="https://github.com/user-attachments/assets/a060109a-7796-4ecf-b87b-7babc356a5a6" />
+
+Then:
+
+<img width="1208" height="649" alt="image" src="https://github.com/user-attachments/assets/c1603ae2-bada-4f0f-bcc8-afefa96a9060" />
+
+Click:
+
+Begin, Next, Authorize
+
+Then:
+
+<img width="475" height="99" alt="image" src="https://github.com/user-attachments/assets/1a03b9da-bcfa-447e-bbc5-db37ee8a3d4e" />
+
+Copy
+
+**Deliverable 4.  Using a Chrome remote desktop session on mgmt01, ssh into your log01's named user account, similar to the screenshot below. Provide a screenshot that shows your CRD session as well as your SSH login.**
+
+
+
+
 
 
 
