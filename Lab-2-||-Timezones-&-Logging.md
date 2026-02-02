@@ -58,10 +58,6 @@ If the line looks slightly different but contains **TraditionalFileFormat**, com
 
 `sudo cat /var/log/syslog | grep timingiseverything`
 
-You should see this:
-
-<img width="644" height="68" alt="{F599E57B-C9E8-4053-BAA7-5AE13E3CFF89}" src="https://github.com/user-attachments/assets/9101e048-b635-4b94-96bf-48e5da9072ff" />
-
 <img width="558" height="78" alt="image" src="https://github.com/user-attachments/assets/5bd959e2-0045-46df-8b01-50732d3adc34" />
 
 **Deliverable 1.  Provide a screenshot similar to the one below that shows increased fidelity as well as timezone/offset information on rw01.** 
