@@ -284,6 +284,11 @@ Then go to Log01:
 
 <img width="1536" height="1024" alt="network diagram" src="https://github.com/user-attachments/assets/ca8d4ff9-8e18-441d-8dae-42833f3b5640" />
 
+Deliverable 9.  Create a Tech Journal page on time settings for various operating system logs, you can start with xubuntu and rocky linux.  How do you enhance the logs so that time stamp information is captured? Provide a link.
+
+[Tech Journal: Time Settings for OS Logs](https://github.com/JosephMayfield/SEC-350-01/wiki/Tech-Journal:-Time-Settings-for-OS-Logs)
+
+
 
 
 
