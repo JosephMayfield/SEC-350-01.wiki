@@ -75,6 +75,9 @@ You should now be able to ping resolve DNS
 
 ## **Deliverable 4:  Submit a successful ping to google.com from web01, and make sure your hostname is correct as well.**
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/fa771adb-2e2c-40c9-991f-2b34528cff6b" />
+
+
 <img width="707" height="210" alt="{997EDCA7-8363-41EB-ABCC-E0753B609D5C}" src="https://github.com/user-attachments/assets/6c8d9e21-89f0-4e68-b923-32c75d709492" />
 
 # Configuring LOG01 
