@@ -238,6 +238,19 @@ Make sure to restart the rsyslog service on web01.
 
 (If you botch this, you will set up a “logging loop” that will rather quickly fill up log01's hard drive.)
 
+<img width="593" height="59" alt="{13540A10-9F23-48DE-91B8-8ACC8FCB3969}" src="https://github.com/user-attachments/assets/dcb3cc58-afc9-43e2-bafd-927b93dea15c" />
+
+# 4.1 rw01->ssh->web01
+
+SSH into web01 from rw01, & make sure you type the wrong password at least once. If you've enabled keybased authentication, passwords aren't really an issue so use an invalid user instead.
+
+<img width="550" height="308" alt="{623D024B-6C53-4953-A6BE-E9F8732EF85B}" src="https://github.com/user-attachments/assets/47e90bb7-cf09-437a-a39e-7925c8acf62f" />
+
+
+
+
+
+
 
 
 
