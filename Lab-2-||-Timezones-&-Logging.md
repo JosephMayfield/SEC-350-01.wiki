@@ -274,6 +274,18 @@ Then go to Log01:
 
 <img width="917" height="601" alt="{CA094A50-8055-4C77-B8F2-3E978F0AA847}" src="https://github.com/user-attachments/assets/08a85186-275b-4a78-9cd9-2752fdc28ffa" />
 
+**Deliverable 8.  Update your network diagram that encompasses all of the systems and networks you have worked with thus far. This should always be included in your tech journal for each lab, and it will change over time. You can use any tool that you would like to, whether it’s Lucid Chart, Draw.io, or crayon and paper. Your network diagram should include clear representation of:**
+
+**WAN, DMZ, and LAN**
+
+**RW01, FW01, Web01, Mgmt01, and Log01 in the appropriate network segment**
+
+**Connections between them where necessary**
+
+<img width="1536" height="1024" alt="network diagram" src="https://github.com/user-attachments/assets/ca8d4ff9-8e18-441d-8dae-42833f3b5640" />
+
+
+
 
 
 
