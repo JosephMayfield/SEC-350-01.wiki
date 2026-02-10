@@ -246,6 +246,43 @@ SSH into web01 from rw01, & make sure you type the wrong password at least once.
 
 <img width="550" height="308" alt="{623D024B-6C53-4953-A6BE-E9F8732EF85B}" src="https://github.com/user-attachments/assets/47e90bb7-cf09-437a-a39e-7925c8acf62f" />
 
+**Deliverable 6.  Login to log01 via mgmt01, Take a screenshot showing the failed login from your mgmt01 linux system.**
+
+<img width="899" height="368" alt="{E8E5ECE2-46BE-4BA8-9CE4-A298FB175199}" src="https://github.com/user-attachments/assets/7cd1a218-0c51-43a8-8aa6-892a0084a298" />
+
+# 5.0 fw01: Logging Authorization Events
+
+We are going to adjust the VyOS configuration to send authentication messages from fw01 to log01.  Note, VyOS does produce a ton of seemingly innocuous authentication messages which we are going to have to deal with at some point.
+
+<img width="626" height="75" alt="{DAAE21D9-5530-495E-8F95-AB3584163D84}" src="https://github.com/user-attachments/assets/1eb83dde-61b9-4de4-9298-54c42e83c5a9" />
+
+Changing my password
+
+<img width="959" height="214" alt="{0A8BDC62-8968-4A4D-9F7C-309EDCD554A8}" src="https://github.com/user-attachments/assets/f718df31-02f5-4036-b3a9-c41b4f0d2464" />
+
+Then adding the authpriv
+
+<img width="960" height="197" alt="{59E7247A-096E-4C88-9FF9-9A928EA30B00}" src="https://github.com/user-attachments/assets/cf9ed14f-5be3-4da8-aa59-17680363a2cf" />
+
+Exit out of VyOS repeatedly until you are forced to login again  you can do this over ssh or from the console. Login again. This should send fw01 authentication events to your log01 server. Make sure you make a mistake on one of the logins.
+
+Then go to Log01:
+
+<img width="275" height="189" alt="{2D1A5B9E-D521-40B3-A649-F006D0531C7F}" src="https://github.com/user-attachments/assets/2ab542d7-ccd5-46c5-a004-7dcbdde68081" />
+
+**Deliverable 7.  Submit  a screenshot showing the tree structure of log01 /var/log/remote-syslog directory as well as the contents of a failed login message from fw01. It should look like the following screenshot. If tree is missing, install it.**
+
+<img width="917" height="601" alt="{CA094A50-8055-4C77-B8F2-3E978F0AA847}" src="https://github.com/user-attachments/assets/08a85186-275b-4a78-9cd9-2752fdc28ffa" />
+
+
+
+
+
+
+
+
+
+
 
 
 
