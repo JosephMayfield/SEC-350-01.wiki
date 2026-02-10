@@ -22,5 +22,7 @@
 
 [Lab 2 || Timezones & Logging](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-2-%7C%7C-Timezones-&-Logging)
 
+[Time Settings for OS Logs](https://github.com/JosephMayfield/SEC-350-01/wiki/Tech-Journal:-Time-Settings-for-OS-Logs)
+
 
 
