@@ -20,5 +20,7 @@
 
 ## Week 2 
 
+[Lab 2 || Timezones & Logging](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-2-%7C%7C-Timezones-&-Logging)
+
 
 
