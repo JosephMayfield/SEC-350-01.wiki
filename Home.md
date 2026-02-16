@@ -24,5 +24,7 @@
 
 [Time Settings for OS Logs](https://github.com/JosephMayfield/SEC-350-01/wiki/Tech-Journal:-Time-Settings-for-OS-Logs)
 
+## Week 3
+
 
 
