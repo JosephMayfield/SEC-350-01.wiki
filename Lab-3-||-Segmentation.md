@@ -56,6 +56,57 @@ Repeat the exact same steps I did for the WKS01 but make sure you configure the 
 
 MGMT02 IP configuration:
 
+<img width="399" height="455" alt="image" src="https://github.com/user-attachments/assets/dccf2247-f6e3-4c59-a179-ec57a590b591" />
+
+# Switch to mgmt02
+
+# Deliverable 3.  On mgmt02, provide a screenshot similar to the following one
+
+<img width="406" height="241" alt="image" src="https://github.com/user-attachments/assets/7eba1de4-1e87-4356-8158-4a5c1d121b54" />
+
+# Step 6: Shutdown log01
+
+Say goodbye to your syslog server! If you are done with previous labs, feel free to turn it off. It will be removed in a few days. We are going to configure a new box called wazuh that will eventually capture security relevant logs from configured systems.
+
+# Step 7: Configure server Wazuh
+
+Wazuh is a new ubuntu server. Configure it on the ****SEC350-MGMT**** network with the following address information. It may take some time to boot because it's looking for a non-existent dhcp server.
+
+****Now we will setup Wazuh:****
+
+****Add Wazuh to the MGMT network, Then take a snapshot and then boot up Wazuh****
+
+<img width="398" height="204" alt="image" src="https://github.com/user-attachments/assets/707c857d-7a8c-4407-b04b-902a747f90fa" />
+
+Sign into Wazuh:
+
+****(Username: Champuser)****
+
+****(Password: Ch@mpl@1n!25)****
+
+****Made a new account****
+
+<img width="703" height="345" alt="image" src="https://github.com/user-attachments/assets/43c5b253-553e-46f0-bbc6-fcf5956063ea" />
+
+<img width="425" height="38" alt="image" src="https://github.com/user-attachments/assets/fc2fa781-787f-4e60-adc3-6185ed255040" />
+
+****Configure your Wazuh interface:****
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
