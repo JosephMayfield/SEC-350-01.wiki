@@ -1,8 +1,8 @@
-# Deliverable 1:  Validate LAN access (you will test MGMT later) Provide a screenshot similar (change the IP address) to the one below.  From WKS01:
+## Deliverable 1:  Validate LAN access (you will test MGMT later) Provide a screenshot similar (change the IP address) to the one below.  From WKS01:
 
 <img width="605" height="607" alt="image" src="https://github.com/user-attachments/assets/7299a745-6122-45cb-add6-bc83c6a1b391" />
 
-# Deliverable 2:  You should also be able to get to your DMZ based web server from WKS01.  Provide a screenshot from WKS01 similar to the one below:
+## Deliverable 2:  You should also be able to get to your DMZ based web server from WKS01.  Provide a screenshot from WKS01 similar to the one below:
 
 <img width="988" height="700" alt="image" src="https://github.com/user-attachments/assets/07fa7614-33dc-4466-b77d-f582701031af" />
 
@@ -60,7 +60,7 @@ MGMT02 IP configuration:
 
 # Switch to mgmt02
 
-# Deliverable 3.  On mgmt02, provide a screenshot similar to the following one
+## Deliverable 3.  On mgmt02, provide a screenshot similar to the following one
 
 <img width="406" height="241" alt="image" src="https://github.com/user-attachments/assets/7eba1de4-1e87-4356-8158-4a5c1d121b54" />
 
@@ -90,7 +90,47 @@ Sign into Wazuh:
 
 <img width="425" height="38" alt="image" src="https://github.com/user-attachments/assets/fc2fa781-787f-4e60-adc3-6185ed255040" />
 
-****Configure your Wazuh interface:****
+**Configure your Wazuh interface:**
+
+<img width="479" height="21" alt="image" src="https://github.com/user-attachments/assets/7913f043-87e8-4d57-9990-9772dfff933e" />
+
+I deleted some text and then added this
+
+<img width="431" height="234" alt="image" src="https://github.com/user-attachments/assets/37d9f538-d988-4b98-8303-5764cc85a644" />
+
+Save your script
+
+**Then change the hostname**
+
+<img width="470" height="75" alt="image" src="https://github.com/user-attachments/assets/9a3e506d-a521-4ae9-a5fe-fd9aeafad8d3" />
+
+**Reboot**
+
+**Sign in as your new user**
+
+I have already done this before setting up the hostname
+
+## Deliverable 4.  On Wazuh, provide a screenshot similar to the one below that shows your correct hostname, named administrative (sudo) user logged in, and able to ping google.com and curl your web server.
+
+<img width="821" height="488" alt="image" src="https://github.com/user-attachments/assets/fd33f683-3de0-4090-9e0b-792474f317a5" />
+
+<img width="687" height="266" alt="image" src="https://github.com/user-attachments/assets/221cd87f-d645-456f-86f7-0ca83a44066d" />
+
+# Switch to web01
+
+# Switch to fw01
+
+# Switch to MGMT01
+
+
+
+
+
+
+
+
+
+
 
 
 
