@@ -116,11 +116,50 @@ I have already done this before setting up the hostname
 
 <img width="687" height="266" alt="image" src="https://github.com/user-attachments/assets/221cd87f-d645-456f-86f7-0ca83a44066d" />
 
-# Switch to web01
+### Switch to web01
 
-# Switch to fw01
+<img width="426" height="133" alt="image" src="https://github.com/user-attachments/assets/fbfa51a4-81a4-47c8-adc6-14cf59922ebd" />
 
-# Switch to MGMT01
+### Switch to fw01
+
+<img width="558" height="221" alt="image" src="https://github.com/user-attachments/assets/ef905021-3ac5-4889-bdab-0340899f2567" />
+
+### Switch to MGMT01
+
+## Deliverable 5. On mgmt1, provide a screenshot similar to the one below showing:
+
+* ssh from mgmt1 on LAN to wazuh on MGMT
+
+* another ping to Google
+
+* traceroute to champlain.edu with 4 hops
+
+<img width="802" height="573" alt="image" src="https://github.com/user-attachments/assets/1e57ca35-0311-4fc7-bb2e-a873750ba206" />
+
+## Deliverable 6. A screenshot similar to the one below that shows a ping from web01 to wazuh.
+
+<img width="552" height="214" alt="image" src="https://github.com/user-attachments/assets/7b652cd9-eff6-4926-9f46-5448811a942b" />
+
+## Deliverable 7.  Export the firewall configurations at the end of Module 03 for fw-mgmt and fw1.  The following command line will provide the most usable format.  Provide screenshots or links to your firewall configurations in github.
+
+**fw-mgmt:**
+
+`show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" > fw-mgmt-config.txt`
+
+
+
+**fw1-joseph:**
+
+`show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" > fw1-config.txt`
+
+
+
+
+
+
+
+
+
 
 
 
