@@ -146,11 +146,21 @@ I have already done this before setting up the hostname
 
 `show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" > fw-mgmt-config.txt`
 
-
+<img width="935" height="607" alt="image" src="https://github.com/user-attachments/assets/2e005a76-ec68-478a-a6b4-8329a0e35767" />
 
 **fw1-joseph:**
 
 `show configuration commands | grep -v "syslog\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" > fw1-config.txt`
+
+<img width="934" height="686" alt="image" src="https://github.com/user-attachments/assets/c31ee8b6-0943-4504-ba33-c4e6288a44ff" />
+
+## Deliverable 8.  Update your network diagram and add it to your github. Provide a link.
+
+<img width="950" height="717" alt="image" src="https://github.com/user-attachments/assets/d6043f70-ede3-4125-81a0-273fb29718e8" />
+
+
+
+
 
 
 
