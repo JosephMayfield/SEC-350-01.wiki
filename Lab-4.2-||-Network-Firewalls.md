@@ -66,6 +66,35 @@ If that dosnt work, try this command
 
 <img width="1397" height="129" alt="image" src="https://github.com/user-attachments/assets/88a6c75b-6aaa-45b9-ad26-d82843580d47" />
 
+**Step 2: Allow http inbound**
+
+Allow http traffic from the WAN to the DMZ based web01 using the following syntax, remember you use your IP address for web01.
+
+Using what you know about VyOS syntax, figure out how to append rule 10 to the WAN-to-DMZ firewall
+
+configure
+
+`set firewall ipv4 name WAN-to-DMZ rule 10 action accept`
+
+`set firewall ipv4 name WAN-to-DMZ rule 10 description "allow http from WAN to DMZ"`
+
+`set firewall ipv4 name WAN-to-DMZ rule 10 destination address 172.16.50.3`
+
+`set firewall ipv4 name WAN-to-DMZ rule 10 destination port 80`
+
+`set firewall ipv4 name WAN-to-DMZ rule 10 protocol tcp`
+
+`commit`
+
+`save`
+
+`exit`
+
+<img width="721" height="399" alt="image" src="https://github.com/user-attachments/assets/6d3c812b-2388-4a4d-93b9-ae79b1e674d1" />
+
+
+
+
 
 
 
