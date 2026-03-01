@@ -134,7 +134,7 @@ Then do this:
 
 Add this inside, then save it: 
 
-<img width="747" height="230" alt="image" src="https://github.com/user-attachments/assets/6eef75de-2f51-4e8e-b8a3-b6a8bd7ea39c" />
+<img width="972" height="633" alt="image" src="https://github.com/user-attachments/assets/18585e77-972a-4e7a-9349-ccc1b3992e87" />
 
 Restart httpd:
 
