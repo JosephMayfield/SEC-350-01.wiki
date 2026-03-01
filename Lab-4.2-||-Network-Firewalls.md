@@ -116,6 +116,42 @@ Run:
 
 <img width="1019" height="270" alt="image" src="https://github.com/user-attachments/assets/a978b05f-c361-4a93-b9c7-9e7fbc62d7b2" />
 
+💡We will reserve rule 1 for two conditions.  The first is to allow established connections back out again; the second would be to have an open rule that allows all connections.  Typically, this would be the only rule in such a firewall.
+
+Deliverable 2:  Take a screenshot similar to the one below that shows a failed wget or curl (1) followed by a successful connection to your web server.  Make sure you've deleted the default welcome.conf file, you've restarted httpd and have added a simple index.html banner as shown in (2). 
+
+Go to **web01**:
+
+<img width="432" height="125" alt="image" src="https://github.com/user-attachments/assets/d9e58a1e-e4ef-44e3-8f75-710cd45eaac5" />
+
+Do this: 
+
+<img width="337" height="33" alt="image" src="https://github.com/user-attachments/assets/b5c23e4c-0b9d-41f5-b10c-628a00c84e6e" />
+
+Then do this:
+
+<img width="404" height="32" alt="image" src="https://github.com/user-attachments/assets/55d0dc60-5815-4f62-b4ce-bae0501fbbb2" />
+
+Add this inside, then save it: 
+
+<img width="747" height="230" alt="image" src="https://github.com/user-attachments/assets/6eef75de-2f51-4e8e-b8a3-b6a8bd7ea39c" />
+
+Restart httpd:
+
+<img width="856" height="374" alt="image" src="https://github.com/user-attachments/assets/48ef37a0-5d27-4ff9-be1f-b2fed335d623" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
