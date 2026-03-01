@@ -140,6 +140,29 @@ Restart httpd:
 
 <img width="856" height="374" alt="image" src="https://github.com/user-attachments/assets/48ef37a0-5d27-4ff9-be1f-b2fed335d623" />
 
+Go to rw01 and do this for your Deliverable:
+
+<img width="975" height="488" alt="image" src="https://github.com/user-attachments/assets/d7cc077d-4e7e-49ec-9c86-3ddeb959d501" />
+
+**Step 4: DMZ and LAN Traffic Firewalls**
+
+We are going to continue our firewalling by creating default firewalls for LAN and DMZ and link them to zone policies.  The completed DMZ and LAN zones should look like this.
+
+**Firewalls**
+
+<img width="928" height="73" alt="image" src="https://github.com/user-attachments/assets/ff08b2a4-6fb4-400c-a9a1-c12cc92a1ca6" />
+
+<img width="956" height="122" alt="image" src="https://github.com/user-attachments/assets/45424ca6-ab7a-44ab-9ee5-efd181fb7b88" />
+
+<img width="945" height="111" alt="image" src="https://github.com/user-attachments/assets/ebf6e86b-31b4-4cc4-81d9-e2df4902723e" />
+
+<img width="938" height="141" alt="image" src="https://github.com/user-attachments/assets/89921f0d-7e5c-4bf2-a5de-b9c471612820" />
+
+
+
+
+
+
 
 
 
