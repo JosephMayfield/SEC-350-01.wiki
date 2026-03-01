@@ -52,6 +52,14 @@ Observe and repeat the following commands.  In the shot below, we have created f
 
 Attempt to connect to web01 via rw01, & it should fail:
 
+<img width="458" height="113" alt="image" src="https://github.com/user-attachments/assets/2f8846d9-024a-4f71-8685-4304558b0482" />
+
+On fw01, monitor your firewall logs with the following command:
+
+`tail -f /var/log/messages.1 | grep WAN`
+
+
+
 
 
 
