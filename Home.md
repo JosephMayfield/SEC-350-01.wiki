@@ -30,6 +30,9 @@
 
 ## Week 4
 
+[Lab 4.1 || Wazuh](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-4.1-%7C%7C-Wazuh)
+
+
 
 
 
