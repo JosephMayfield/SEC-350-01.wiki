@@ -92,6 +92,35 @@ configure
 
 <img width="721" height="399" alt="image" src="https://github.com/user-attachments/assets/6d3c812b-2388-4a4d-93b9-ae79b1e674d1" />
 
+Then do: 
+
+<img width="722" height="237" alt="image" src="https://github.com/user-attachments/assets/f66a361f-4368-4b1b-899d-58eb914bd810" />
+
+Try to connect via http, the connection should still fail:
+
+<img width="740" height="133" alt="image" src="https://github.com/user-attachments/assets/deb1ff34-c513-44c3-9e97-fdc7a95706ac" />
+
+This time the failure is due to another firewall.  **The communication was stopped on the way back out, not on the way in.  We need to explicitly tell the DMZ-TO-WAN firewall to allow established connections initiated from the WAN back out again.**  The following log shows the DMZ-TO-WAN default drop at work here.
+
+<img width="721" height="81" alt="image" src="https://github.com/user-attachments/assets/446cbe10-bb84-4521-b3d7-bc6a5cacfe8b" />
+
+**Step 3: Allowing established connections back out again**
+
+The following screenshot shows an updated DMZ-to-WAN firewall rule that will allow connections that were let in the door, back out again.
+
+<img width="1020" height="386" alt="image" src="https://github.com/user-attachments/assets/0482a645-eb65-40ba-a2d7-940a952ed331" />
+
+Run:
+
+`show firewall ipv4 name DMZ-to-WAN`
+
+<img width="1019" height="270" alt="image" src="https://github.com/user-attachments/assets/a978b05f-c361-4a93-b9c7-9e7fbc62d7b2" />
+
+
+
+
+
+
 
 
 
