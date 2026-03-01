@@ -58,6 +58,19 @@ On fw01, monitor your firewall logs with the following command:
 
 `tail -f /var/log/messages.1 | grep WAN`
 
+If that dosnt work, try this command
+
+`sudo journalctl -k -f | grep WAN_`
+
+**Deliverable 1:  Provide a screenshot showing a [WAN-TO-DMZ-default-D]  log entry similar to the one above.**
+
+<img width="1397" height="129" alt="image" src="https://github.com/user-attachments/assets/88a6c75b-6aaa-45b9-ad26-d82843580d47" />
+
+
+
+
+
+
 
 
 
