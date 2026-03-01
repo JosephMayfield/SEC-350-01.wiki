@@ -84,6 +84,17 @@ You want to see:
 
 **Deliverable 3. Attempt an ssh login using an invalid user on web01 similar to the screenshot below. Search web01's wazuh security events until you find the associated event.**
 
+Go back to CMD:
+
+<img width="913" height="206" alt="image" src="https://github.com/user-attachments/assets/eafa4d8f-0027-4373-b5c6-e0b4f8acbfcf" />
+
+Go back to Wazuh in Chrome: 
+
+<img width="981" height="556" alt="image" src="https://github.com/user-attachments/assets/4a7cba5b-b30b-4e49-bad5-8ee61976595e" />
+
+
+
+
 
 
 
