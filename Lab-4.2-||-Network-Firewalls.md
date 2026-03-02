@@ -210,6 +210,54 @@ Run these:
 
 <img width="950" height="355" alt="image" src="https://github.com/user-attachments/assets/b6bec735-a343-49f1-84ca-f315c6314616" />
 
+**Step 9: Configure WAN-TO-LAN Firewall**
+
+Create the WAN-TO-LAN firewall, link it to the appropriate zones and allow established connections back from WAN to LAN
+
+Commands I ran:
+
+<img width="1018" height="220" alt="image" src="https://github.com/user-attachments/assets/ea4bb3ce-8c15-4758-b788-8b86f3b77b05" />
+
+Continue:
+
+<img width="1016" height="248" alt="image" src="https://github.com/user-attachments/assets/b3592a44-04ba-422b-9441-cbb7f093adde" />
+
+**Deliverable 5:  Submit a screenshot showing a LAN-TO-WAN browsing session between wks01 and champlain.edu**
+
+<img width="1005" height="770" alt="image" src="https://github.com/user-attachments/assets/9b73e2e9-96e2-4366-ba13-15978adca84d" />
+
+**Step 10: Configure LAN to DMZ Firewall**
+
+As communication between LAN and DMZ is currently broken, we need to create a firewall, assign to the appropriate zone policy and adjust it to only allow the traffic we want to go through.  We want wks01 to be able to browse to web01 and we want mgmt01 to ssh into anything on the DMZ.
+
+With that in mind, create firewall rules on LAN-TO-DMZ that allows 
+* 80/tcp from LAN to web01.
+* 22/tcp from mgmt01 to the DMZ
+
+Run these commands:
+
+<img width="1017" height="331" alt="image" src="https://github.com/user-attachments/assets/0631b610-ac28-479d-ad19-b06a664c65c3" />
+
+Continue:
+
+<img width="1018" height="502" alt="image" src="https://github.com/user-attachments/assets/40048fd4-9665-4ad2-976b-69179e959644" />
+
+**Deliverable 6:  Screenshot showing web session between wks01 and web01.**
+
+<img width="1024" height="456" alt="image" src="https://github.com/user-attachments/assets/4ad8149b-e1a9-4046-8113-742d959afc60" />
+
+Deliverable 7.  ssh into web01 from using the username testwazuhafterfirewall.  Attempt this until the session is closed by web01. Provide a screenshot similar to the one below that shows a related security event in wazuh, after fw1 was configured.
+
+
+
+
+
+
+
+
+
+
+
 
 
 
