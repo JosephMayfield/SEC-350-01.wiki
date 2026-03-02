@@ -148,15 +148,85 @@ Go to rw01 and do this for your Deliverable:
 
 We are going to continue our firewalling by creating default firewalls for LAN and DMZ and link them to zone policies.  The completed DMZ and LAN zones should look like this.
 
+**Firewall Setup**
+
+<img width="497" height="139" alt="image" src="https://github.com/user-attachments/assets/e7d57af7-59ab-4d8c-90e8-76527e451b0d" />
+
+DO NOT RUN LAST COMMAND IN PIC ABOVE
+
+<img width="495" height="137" alt="image" src="https://github.com/user-attachments/assets/2913840a-2208-49dd-81fc-8d2a054a412c" />
+
 **Firewalls**
 
-<img width="928" height="73" alt="image" src="https://github.com/user-attachments/assets/ff08b2a4-6fb4-400c-a9a1-c12cc92a1ca6" />
+<img width="738" height="430" alt="image" src="https://github.com/user-attachments/assets/61420a5e-4e3e-46fc-a7c7-501e21feaf76" />
 
-<img width="956" height="122" alt="image" src="https://github.com/user-attachments/assets/45424ca6-ab7a-44ab-9ee5-efd181fb7b88" />
+I kind of went ahead. Your output, which should be different, but this is correct.
 
-<img width="945" height="111" alt="image" src="https://github.com/user-attachments/assets/ebf6e86b-31b4-4cc4-81d9-e2df4902723e" />
+**Zones**
 
-<img width="938" height="141" alt="image" src="https://github.com/user-attachments/assets/89921f0d-7e5c-4bf2-a5de-b9c471612820" />
+<img width="568" height="366" alt="image" src="https://github.com/user-attachments/assets/3b58c34d-289c-4a1d-93a0-13fce0208be9" />
+
+<img width="567" height="256" alt="image" src="https://github.com/user-attachments/assets/e5a3fe2a-fb1d-43ec-92b7-4f5b54baf4c7" />
+
+**Step 5: Wassup with Wazuh?**
+
+Right now, we have firewalls whose only rules are to drop everything (except port 80 to web01 from the WAN).  We are now going to use debugging techniques shown earlier to find out why our Wazuh traffic doesn’t work between DMZ and LAN (actually MGMT, but fw01 does not know about the MGMT network, just the LAN).
+
+The Wazuh server expects clients to connect to it via tcp/1514 and tcp/1515, this is a good connection to start with.  We will examine our logs to see if there are any drop messages for these ports.
+
+<img width="1021" height="113" alt="image" src="https://github.com/user-attachments/assets/ee2cd73b-5446-4bce-b494-a22ab90b9518" />
+
+**Step 6: Allow Wazuh agent communications**
+
+The following firewall rule allows 1514,1515 TCP through the DMZ-to-LAN firewall.
+
+The following are the commands I ran
+
+<img width="509" height="193" alt="image" src="https://github.com/user-attachments/assets/b4d47272-df8c-4044-8059-6e6999e0bc5f" />
+
+<img width="805" height="230" alt="image" src="https://github.com/user-attachments/assets/c8826ff3-7fce-499e-afdf-7d7744ac00bc" />
+
+**Step 7: Allowing established Wazuh traffic back**
+
+Try finding LAN-to-DMZ traffic that has been dropped that has a SPT=1514,1515.  This is a tcp connection, so we need to allow established back through the related firewall (LAN-to-DMZ)
+
+Run these commands:
+
+<img width="1022" height="386" alt="image" src="https://github.com/user-attachments/assets/0e48e42c-79b2-4b40-94ca-cbc8c0ff4387" />
+
+**Deliverable 4.  Provide a screenshot of your new LAN-to-DMZ rule 1 that allows established connections back through the LAN-to-DMZ firewall.**
+
+<img width="768" height="142" alt="image" src="https://github.com/user-attachments/assets/69e1c4cf-8399-4a23-a886-f02635d67606" />
+
+**Step 8: Configure LAN-TO-WAN Firewall**
+
+We are receiving complaints from our Burlington-based employees because they cannot surf the internet or listen to Spotify.  It is also likely that CRD is no longer working.  We need to allow clients to initiate any connections to the WAN.  This one requirement can be the Achilles Heel of network security.  Clients in this zone typically need to initiate connections in a very permissive manner to do their jobs.  We may need to look at supplementary host based controls and restrictive web proxies later.
+
+Create a default LAN to WAN firewall and associate it with the appropriate zone policy.  This firewall will have only one rule allowing LAN clients to initiate WAN connections.
+
+The completed LAN-TO-WAN firewall looks like:
+
+Run these:
+
+<img width="950" height="355" alt="image" src="https://github.com/user-attachments/assets/b6bec735-a343-49f1-84ca-f315c6314616" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
