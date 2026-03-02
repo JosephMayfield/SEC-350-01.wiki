@@ -32,6 +32,7 @@
 
 [Lab 4.1 || Wazuh](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-4.1-%7C%7C-Wazuh)
 
+[Lab 4.2](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-4.2-%7C%7C-Network-Firewalls)
 
 
 
