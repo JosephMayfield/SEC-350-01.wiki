@@ -300,6 +300,156 @@ Continue:
 
 **Deliverable 8.  Provide a screenshot similar to the one below**
 
+<img width="1153" height="826" alt="image" src="https://github.com/user-attachments/assets/355851ae-fdb1-480b-9af4-844de4bd4632" />
+
+`ping champlain.edu`
+
+<img width="480" height="187" alt="image" src="https://github.com/user-attachments/assets/17c692ae-dd2f-4fce-a177-182ce3da73c3" />
+
+**Deliverable 9.  Provide the output of: show zone on fw-mgmt**
+
+<img width="922" height="518" alt="image" src="https://github.com/user-attachments/assets/1d0b662c-62ab-48e1-b25e-457beccc41e8" />
+
+<img width="922" height="470" alt="image" src="https://github.com/user-attachments/assets/f0ec3174-31f0-4bc2-817f-9e7c0526856d" />
+
+**Deliverable 10.  Provide the output of: show firewall name LAN-TO-MGMT**
+
+<img width="921" height="349" alt="image" src="https://github.com/user-attachments/assets/998da8f3-6a0d-4e51-8df6-aa52026e55c0" />
+
+**Deliverable 11.  Provide the output of: show firewall name MGMT-TO-LAN**
+
+<img width="927" height="381" alt="image" src="https://github.com/user-attachments/assets/32bcfda8-8f15-47ef-91d1-9fca22a4fce5" />
+
+**Deliverable 12.  From mgmt01, Run an ssh test on web01 with a tag that indicates that this is a test of fw-mgmt.  Take a screenshot of the resulting log within wazuh.**
+
+I had forgotten to add this firewall rule so deliverable 12 would not work unless i added this in:
+
+<img width="923" height="391" alt="image" src="https://github.com/user-attachments/assets/1c87a3fc-152d-4e38-b17b-48a401e386c0" />
+
+<img width="1273" height="852" alt="image" src="https://github.com/user-attachments/assets/25f7fc7c-b8bb-4a3f-9ed2-32168b21690b" />
+
+**Deliverable 13.  You have a good deal to reflect on and document this week (including the last lab).  Make sure you clearly document your week's technical work which includes:**
+* Updating vyos
+* Configuring RIP
+* Firewall Zones creation
+* Firewall Rule creation
+* Debugging Firewall Blocks
+* Exporting vyos configurations
+
+**Deliverable 13 – Weekly Technical Reflection**
+
+**Joseph Mayfield – SYS-265**
+
+This week I worked on updating VyOS, configuring RIP, creating firewall zones, building firewall rules, debugging firewall issues, and exporting configurations.
+
+**Updating VyOS**
+
+I checked the current version of VyOS using:
+
+`show version`
+
+Then I updated the system using:
+
+`add system image`
+
+After installing the new image, I rebooted the router and verified the new version was running.
+
+**What I learned:**
+
+VyOS keeps multiple system images, so updates are safe. You must reboot for the new version to apply.
+
+**Configuring RIP**
+
+I enabled RIP so routers could dynamically share routes instead of using static routes.
+
+In configuration mode, I set RIP on the correct interfaces and added the network:
+
+`set protocols rip interface ethX`
+
+`set protocols rip network 172.16.0.0/16`
+
+Then I committed and saved the changes.
+
+I verified routes using:
+
+`show ip route`
+
+**What I learned:**
+
+RIP automatically shares routing information, but it only works if interfaces and networks are configured correctly.
+
+**Creating Firewall Zones**
+
+I created zones to separate traffic between LAN, WAN, MGMT, and DMZ.
+
+Example:
+
+`set zone-policy zone LAN interface eth1.`
+
+`set zone-policy zone WAN interface eth0`
+
+Then I applied firewall rules between zones.
+
+**What I learned:**
+
+Zones help organize traffic control and improve security by separating networks.
+
+**Creating Firewall Rules**
+
+I created firewall rules to allow specific traffic and block everything else by default.
+
+Example rules:
+
+Allow established connections:
+
+`set firewall ipv4 name LAN-to-WAN rule 1 action accept`
+
+`set firewall ipv4 name LAN-to-WAN rule 1 state established enable.`
+
+Set default drop:
+
+set firewall ipv4 name LAN-to-MGMT default-action drop
+
+**What I learned:**
+
+Rule order matters, and having a default drop rule improves security.
+
+**Debugging Firewall Blocks**
+
+Some traffic was being blocked unexpectedly.
+
+To troubleshoot, I:
+
+Checked rule counters using:
+
+`show firewall ipv4 name LAN-to-MGMT`
+
+* Verified zone assignments
+
+* Confirmed rules were committed and saved
+
+The issue was caused by rule order and missing allow rules.
+
+**What I learned:**
+
+Always check packet counters and rule order when debugging firewall problems.
+
+**Exporting VyOS Configuration**
+
+To back up the configuration, I used:
+
+`show configuration commands`
+
+Then I saved the output to a file for documentation and backup purposes.
+
+**What I learned:**
+
+Exporting configurations is important for documentation, troubleshooting, and disaster recovery.
+
+
+
+
+
 
 
 
