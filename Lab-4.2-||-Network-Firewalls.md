@@ -248,6 +248,65 @@ Continue:
 
 Deliverable 7.  ssh into web01 from using the username testwazuhafterfirewall.  Attempt this until the session is closed by web01. Provide a screenshot similar to the one below that shows a related security event in wazuh, after fw1 was configured.
 
+<img width="1289" height="877" alt="image" src="https://github.com/user-attachments/assets/4c4c66bf-ea48-4f0e-8db8-2cc375559f6e" />
+
+Go to **fw-mgmt**:
+
+## Task 2: Configuring fw-mgmt**
+
+Now that you have the basics of zone and firewall configuration under your belt, you are going to use the techniques shown above in the configuration of fw-mgmt.
+
+**Create LAN and MGMT zones on fw-mgmt**
+
+Create both zones and assign the correct interfaces and firewalls.
+
+My Commands:
+
+<img width="722" height="305" alt="image" src="https://github.com/user-attachments/assets/2462e3ba-fa68-4ec6-81ec-fed37f595250" />
+
+Continue:
+
+<img width="694" height="33" alt="image" src="https://github.com/user-attachments/assets/7e418e76-d802-4aef-8a13-b1349bc3d03b" />
+
+<img width="723" height="82" alt="image" src="https://github.com/user-attachments/assets/8c4b66b1-38e2-4c48-82ab-3310c80fde9f" />
+
+Continue:
+
+<img width="720" height="180" alt="image" src="https://github.com/user-attachments/assets/2e72113a-4e94-4161-8b52-cc47bc4b0f5b" />
+
+Continue:
+
+<img width="723" height="228" alt="image" src="https://github.com/user-attachments/assets/047b9955-fbbe-4800-874c-542a4db5a030" />
+
+Continue:
+
+<img width="721" height="226" alt="image" src="https://github.com/user-attachments/assets/68c3583b-9614-41cf-b4d1-59e5b3421989" />
+
+Continue:
+
+<img width="720" height="115" alt="image" src="https://github.com/user-attachments/assets/badc837c-c729-4ce8-b08c-7e652234fc29" />
+
+Continue:
+
+<img width="725" height="96" alt="image" src="https://github.com/user-attachments/assets/50481042-796a-4ac6-b6fd-4fa601db10d5" />
+
+Continue:
+
+<img width="714" height="85" alt="image" src="https://github.com/user-attachments/assets/9e981d58-3632-43cf-9432-4e147c756f2c" />
+
+Continue:
+
+<img width="719" height="257" alt="image" src="https://github.com/user-attachments/assets/efc85892-2b06-447d-9a27-efb38bdf8494" />
+
+**Deliverable 8.  Provide a screenshot similar to the one below**
+
+
+
+
+
+
+
+
 
 
 
