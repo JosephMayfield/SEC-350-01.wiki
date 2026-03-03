@@ -38,7 +38,7 @@ Run:
 
 `Sudo httpd -M | grep security2`
 
-Deliverable 1.  Restart httpd on web01.  Provide two screenshots similar to the ones below that shows that the security2_module is loaded.
+**Deliverable 1.  Restart httpd on web01.  Provide two screenshots similar to the ones below that shows that the security2_module is loaded.**
 
 <img width="960" height="51" alt="{7F33ED07-CE89-4717-B5EB-220687DD51B2}" src="https://github.com/user-attachments/assets/ccf66c76-1435-41b0-a30e-1284eae6acfd" />
 
