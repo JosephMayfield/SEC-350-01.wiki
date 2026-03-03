@@ -100,7 +100,7 @@ I ran the command /sbin/hostname to get the following output for Deliverable 3.
 
 <img width="557" height="206" alt="{CADE1BB1-1BE5-43F6-B399-4D0CE634AE47}" src="https://github.com/user-attachments/assets/a60d0099-d704-4704-91a1-496e3d1d0b7b" />
 
-Deliverable 5.  Find the error or warning associated with Deliverable 4 in the apache error_log.  Provide a screenshot.
+**Deliverable 5.  Find the error or warning associated with Deliverable 4 in the apache error_log.  Provide a screenshot.**
 
 Do this in your **WEB01 VM:**
 
