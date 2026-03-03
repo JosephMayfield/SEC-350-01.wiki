@@ -80,6 +80,55 @@ Download a php webshell to /var/www/html/shell.php on web01.  Here’s a resourc
 
 <img width="577" height="238" alt="{BEF80933-60E3-440F-BBD4-A4010AB14C71}" src="https://github.com/user-attachments/assets/f4998609-8bdd-46f4-b1b0-d254380d6964" />
 
+Save and Exit:
+
+Now if we head to a browser on MGMT and use the IP as the URL with /shell.php afterwards it should work
+
+<img width="581" height="93" alt="{6A1CFE21-7B63-4687-8500-6B817C83134C}" src="https://github.com/user-attachments/assets/170eef6b-2272-4966-bd28-4894e2cd480e" />
+
+It worked!
+
+**Deliverable 3.  Use the php webshell to execute a command like ifconfig, hostname or whoami.  Provide a screenshot showing remote code execution like the one below.  You may need to be explicit about the path of the commands you wish to run.**
+
+I ran the command /sbin/hostname to get the following output for Deliverable 3.
+
+<img width="571" height="171" alt="{F399C209-84C5-4472-B111-CC438BC4D40E}" src="https://github.com/user-attachments/assets/f410bedf-e722-4809-9967-9e6e87384c2a" />
+
+**Deliverable 4. provide a screenshot that shows what happens when you attempt to run the following command within your webshell.**
+
+`cat /etc/passwd`
+
+<img width="557" height="206" alt="{CADE1BB1-1BE5-43F6-B399-4D0CE634AE47}" src="https://github.com/user-attachments/assets/a60d0099-d704-4704-91a1-496e3d1d0b7b" />
+
+Deliverable 5.  Find the error or warning associated with Deliverable 4 in the apache error_log.  Provide a screenshot.
+
+Do this in your **WEB01 VM:**
+
+The Command: 
+
+<img width="499" height="21" alt="{320DA25C-34B7-42D1-8130-67870D866E40}" src="https://github.com/user-attachments/assets/6c9db211-a458-43af-99f1-380589656159" />
+
+Output:
+
+<img width="959" height="159" alt="{9AA3FA3F-02C3-4F62-B1C1-32B5E9C69893}" src="https://github.com/user-attachments/assets/7819c365-1de8-4ee9-9dc0-425cc8d68cfe" />
+
+Go to **MGMT01:**
+
+Load up Wazuh (172.16.200.10) if you don’t already have it open
+
+Sign in with the creds you saved a while ago
+
+Navigate to Security events which should be from
+Modules > Web01-seb > Security events
+
+
+
+
+
+
+
+
+
 
 
 
