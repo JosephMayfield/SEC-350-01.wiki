@@ -121,6 +121,15 @@ Sign in with the creds you saved a while ago
 Navigate to Security events which should be from
 Modules > Web01-seb > Security events
 
+**Deliverable 6.  Find the same alert in wazuh, provide a screenshot similar to the one below.  You will see two types of events. 404 events directly from the apache logs but you should see some modsecurity events as well.**
+
+<img width="912" height="581" alt="{82F1790E-B6F2-4529-AD5D-46A90B6B37A8}" src="https://github.com/user-attachments/assets/7c916d9b-516f-46ef-ac2e-a2057e5e051b" />
+
+<img width="899" height="460" alt="{84C422D7-3A27-4BFB-91FE-1B44C5EE1DDD}" src="https://github.com/user-attachments/assets/9def120f-68d3-421b-b0f2-b513d8ff62db" />
+
+
+
+
 
 
 
