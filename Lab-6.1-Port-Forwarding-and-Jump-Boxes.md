@@ -137,6 +137,28 @@ Then for the ssh-keygen leave everything BLANK
 
 <img width="600" height="369" alt="image" src="https://github.com/user-attachments/assets/2a8089e5-a51a-4bfd-8ab1-b43a1f5eea84" />
 
+Go to rw01 and type this:
+
+ssh-keygen -t ed25519 -f ~/.ssh/jump_key_rw01 -C "SSH key from rw01 to jump-joseph for admin access"
+
+When prompted, type a passphrase
+
+**(Use your name not mine)**
+
+<img width="859" height="343" alt="image" src="https://github.com/user-attachments/assets/daaca97a-6649-4a18-b2bf-c1bf20192215" />
+
+Run:
+
+**ls -l ~/.ssh/**
+
+<img width="480" height="127" alt="image" src="https://github.com/user-attachments/assets/df76c0ce-397d-4be5-91f8-2ea60f053543" />
+
+
+
+
+
+
+
 
 
 
