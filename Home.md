@@ -36,7 +36,7 @@
 
 ## Week 5
 
-
+[Lab 5 || Wazuh WUF](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-5-%7C%7C-Wazuh-WAF)
 
 
 
