@@ -1,0 +1,175 @@
+<img width="623" height="83" alt="image" src="https://github.com/user-attachments/assets/b8bfb295-65a7-46a4-8386-52c2556ef8c0" />
+
+## Remove your static route from rw01
+
+`ip route show`
+
+<img width="540" height="101" alt="image" src="https://github.com/user-attachments/assets/86bebadf-0be0-451f-bc6b-bc3ee986924e" />
+
+We need to delete the part that is in yellow
+
+Run this command on **RW01**:
+
+`sudo ip route del 172.16.50.0/29`
+
+<img width="391" height="58" alt="image" src="https://github.com/user-attachments/assets/ce472562-3e9e-4c1e-95bf-4e051785e441" />
+
+**Deliverable 1.  Provide a screenshot from rw01 similar to the one below that no longer shows the route to the DMZ network.**
+
+`ip route`
+
+<img width="521" height="93" alt="image" src="https://github.com/user-attachments/assets/4ee08061-e0c9-482e-be27-02abbbeedf3e" />
+
+Go to **FW01**:
+
+<img width="719" height="367" alt="image" src="https://github.com/user-attachments/assets/1e3a3a0e-d478-44d4-9ac5-957d70217b66" />
+
+Go back to **RW01**:
+
+**Deliverable 2.  Provide a screenshot similar to the one below that shows a curl to your fw01's eth0 interface's IP address.**
+
+`ip route`
+
+`curl http://10.0.17.116`
+
+<img width="522" height="263" alt="image" src="https://github.com/user-attachments/assets/cfc2f613-5fbe-48fd-9d01-1b9e48e78199" />
+
+## The Jump Box
+
+<img width="624" height="149" alt="image" src="https://github.com/user-attachments/assets/be7ee039-066d-49a2-9efd-f9061aa29268" />
+
+**Network:** DMZ Network
+
+Boot System Up:
+
+<img width="397" height="206" alt="image" src="https://github.com/user-attachments/assets/d3e201d8-73df-415f-b776-fd57866a151e" />
+
+**IP Address:** 172.16.50.4/29
+
+<img width="787" height="323" alt="image" src="https://github.com/user-attachments/assets/5e559ebd-bca5-4029-9a98-cfe6a8dd9987" />
+
+`sudo netplan apply`
+
+**hostname:** jump-yourname
+
+`sudo hostnamectl set-hostname jump-joseph`
+
+<img width="581" height="55" alt="image" src="https://github.com/user-attachments/assets/dcb02351-556c-428c-8ef7-7f6e5bc6d57e" />
+
+**Create named user sudo’er account**
+
+`sudo adduser joseph`
+
+`sudo usermod -aG sudo joseph`
+
+<img width="186" height="42" alt="image" src="https://github.com/user-attachments/assets/22d57906-44f1-4505-99c4-ebca58b64075" />
+
+Make sure you update preserve_host name so when you reboot it still saves the hostname
+
+`sudo nano /etc/cloud/cloud.cfg`
+
+<img width="907" height="271" alt="image" src="https://github.com/user-attachments/assets/2af3b152-28ca-4c03-9892-ad20acd5d042" />
+
+
+Provide a screenshot similar to the one below that shows the IP address, and a curl to jump's nextdoor neighbor, **WEB01**
+
+Run this again:
+
+``sudo hostnamectl set-hostname jump-joseph``
+
+<img width="522" height="66" alt="image" src="https://github.com/user-attachments/assets/a51476e9-afe1-4a77-be8c-6d0395335919" />
+
+Then reboot:
+
+<img width="946" height="591" alt="image" src="https://github.com/user-attachments/assets/dee9d746-95da-48e7-a113-f306950bba66" />
+
+**Deliverable 3.  Configure jump to have the following characteristics**
+**Network: DMZ Network**
+**IP Address: 172.16.50.4/29**
+**hostname: jump-yourname**
+**Create named user sudo’er account**
+**Provide a screenshot similar to the one below that shows the IP address, and a curl to jump's nextdoor neighbor, web01**
+
+<img width="1033" height="798" alt="image" src="https://github.com/user-attachments/assets/2a8b8565-2042-4e0a-9c51-0d83f3757fc4" />
+
+## Firewalls and SSH
+
+Go to FW01:
+
+* Adjust the firewall rules from LAN-TO-DMZ  such that mgmt01 can ssh into any server on the DMZ.
+
+* Make sure that fw01 is only listening for SSH on the LAN interface (172.16.150.2) and not on all interfaces (0.0.0.0/0)
+
+`set service ssh listen-address 172.16.150.2`
+
+`del service ssh listen-address 0.0.0.0`
+
+`set nat destination rule 20 description WAN->JUMP`
+
+`set nat destination rule 20 destination port 22`
+
+`set nat destination rule 20 protocol tcp`
+
+`set nat destination rule 20 translation address 172.16.50.4`
+
+<img width="689" height="286" alt="image" src="https://github.com/user-attachments/assets/e723fbc0-7021-44fb-9682-5748a141eda7" />
+
+Continue:
+
+set nat destination rule 20 translation port 22
+set firewall ipv4 name WAN-to-DMZ rule 20 description 'SSH from WAN-2-DMZ'
+set firewall ipv4 name WAN-to-DMZ rule 20 action 'accept'
+set firewall ipv4 name WAN-to-DMZ rule 20 destination address '172.16.50.4'
+set firewall ipv4 name WAN-to-DMZ rule 20 destination port 22
+set firewall ipv4 name WAN-to-DMZ rule 20 protocol 'tcp'
+
+<img width="721" height="354" alt="image" src="https://github.com/user-attachments/assets/6365fba0-40af-4948-9e66-7289b99148b9" />
+
+* commit
+
+* save
+
+* exit
+
+Then for the ssh-keygen leave everything BLANK
+
+`ssh-keygen -t ed25519`
+
+<img width="600" height="369" alt="image" src="https://github.com/user-attachments/assets/2a8089e5-a51a-4bfd-8ab1-b43a1f5eea84" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
