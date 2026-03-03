@@ -52,7 +52,7 @@ To do this put in this command:
 
 ## Testing ModSecurity
 
-Deliverable 2.  Provide a screenshot showing that you can get to web01 from rw01.  Make sure you show you are on rw01 (hostname).  Depending on the default rules, modsecurity may not allow you to browse by IP.  If this happens, figure out how to allow IP's in urls.
+**Deliverable 2.  Provide a screenshot showing that you can get to web01 from rw01.  Make sure you show you are on rw01 (hostname).  Depending on the default rules, modsecurity may not allow you to browse by IP.  If this happens, figure out how to allow IP's in urls.**
 
 **Note: If Web01 returns the sample Apache page - create a custom index.html file in /var/www/html that has your name, SEC-350, and Web-01 identified.**
 
