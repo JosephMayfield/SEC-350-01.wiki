@@ -207,6 +207,7 @@ In conclusion, I managed to overcome this lab's challenges by taking my time and
 
 **Deliverable 8.  Update your network diagram and add it to your github. Provide a link.**
 
+<img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/d70d2811-48af-403f-b7b2-b6ab95cc478f" />
 
 
 
