@@ -171,6 +171,45 @@ Then:
 
 <img width="211" height="64" alt="{C6BC21E2-1375-4CCF-84F7-FD37BAE448F3}" src="https://github.com/user-attachments/assets/e4b7d5c4-b19b-4bdd-9945-3c8a95959228" />
 
+**Deliverable 4.  Provide a screenshot similar to the one above that shows a passwordless login from rw01 to jump via tcp/22 directed to fw01's eth0 IP address.**
+
+**(UNABLE TO FIGURE THIS OUT)**
+
+## Create an account for the internal admin
+
+So the external user gets into jump using an ssh key, you will still want to manage jump via SSH from mgmt01.  Make sure you have a named administrative user so you can login as something other than champuser.  When you are done you should have a remote unprivileged passwordless user called yourname-jump, a privileged (sudo) user called yourname.  You can check your work with something like:
+
+**Deliverable 5.  Figure out how to install the wazuh agent on jump.  Note, you can pull the deb package down to mgmt01, scp it to jump and then execute the installation command against the agent installation package.  In this way, you don't have to open up the DMZ-to-WAN firewall.  Provide a screenshot showing the successful registration of your jump server's agent.**
+
+**(UNABLE TO FIGURE THIS OUT)**
+
+**Deliverable 6.  Tech Journal that covers:**
+
+* Netplan configuration, ideally this is a link to your SYS265 tech journal article.
+
+* Port Forwarding and firewall adjustments for vyos
+
+* Creation of a passwordless user on jump
+
+* Key based ssh to the jump box
+
+* Agent installation on jump
+
+**Deliverable 7.  Reflection.  What gave you issues in the lab and how did you overcome them?  Note, this reflection can be either placed in your journal or can be submitted as part of the lab submission.**
+
+**Reflection**
+
+In this lab, I faced the greatest difficulties in setting up NAT destination rules, setting up the jump box, and using passwordless SSH key authentication. During the process of setting up firewall rules and port forwarding, I faced difficulties due to incorrect interface names and incorrect rule numbers. However, I managed to solve this problem by studying firewall syntax and rebuilding the faulty firewall rules from scratch instead of attempting to edit the faulty one.
+
+I also faced another problem during this lab. I had difficulties in setting up the jump box user and pasting the public SSH key into the authorized keys file. During this process, I faced difficulties due to incorrect file permissions and incorrect key locations. However, I managed to solve this problem by studying file permissions and key locations. I also had difficulties in removing the static route from the rw01 device. During this process, I faced difficulties due to incorrect ip route commands. However, I managed to solve this problem by using the correct ip route command.
+
+In conclusion, I managed to overcome this lab's challenges by taking my time and studying the instructions carefully. I also tested everything carefully before proceeding. This lab helped me understand port forwarding, firewall rules, and jump boxes. I also learned that small mistakes in setting up firewall rules and port forwarding can cause problems in setting up a jump box. I also learned that taking your time and studying everything carefully is important in overcoming problems during this lab. I also learned that using the correct ip route command is important in removing routes from a device.
+
+**Deliverable 8.  Update your network diagram and add it to your github. Provide a link.**
+
+
+
+
 
 
 
