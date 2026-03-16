@@ -40,7 +40,7 @@
 
 ## Week 6
 
-[text](url)
+[Lab 6.1 Port Forwarding and Jump Boxes](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-6.1-Port-Forwarding-and-Jump-Boxes)
 
 
 
