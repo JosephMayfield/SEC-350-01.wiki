@@ -137,7 +137,45 @@ Then for the ssh-keygen leave everything BLANK
 
 <img width="600" height="369" alt="image" src="https://github.com/user-attachments/assets/2a8089e5-a51a-4bfd-8ab1-b43a1f5eea84" />
 
-Go to rw01 and type this:
+## Key Generation on rw01
+
+On rw01, create a dedicated keypair that will only be used for ssh access to jump. make sure to name the keypair something other than the default and add a comment indicating its purpose.  Make sure to add a passphrase when prompted.
+
+**Go to rw01 and type this:**
+
+`cd /home/joseph` (yourname)
+
+`mkdir -p keys`
+
+`cd keys`
+
+`pwd`
+
+You should see:
+
+**/home/joseph/keys**
+
+type:
+
+`ssh-keygen -t ed25519 -f joseph-jump -C "ssh key for joseph to access jump"`
+
+* Enter passphrase (empty for no passphrase):
+
+* Type a passphrase (example):
+
+`maker90!`
+
+Then:
+
+* Enter same passphrase again:
+
+<img width="211" height="64" alt="{C6BC21E2-1375-4CCF-84F7-FD37BAE448F3}" src="https://github.com/user-attachments/assets/e4b7d5c4-b19b-4bdd-9945-3c8a95959228" />
+
+
+
+
+
+
 
 
 
