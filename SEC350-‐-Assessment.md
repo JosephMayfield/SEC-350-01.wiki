@@ -84,4 +84,47 @@ stop here and make sure `show interfaces` works.
 
 <img width="468" height="421" alt="image" src="https://github.com/user-attachments/assets/8ca10093-c224-4649-a72f-17ce361485f3" />
 
+### STEP 2 — NAT (required for LAN + DMZ internet)
+
+Back into config
+
+**configure**
+
+`set nat source rule 10 outbound-interface name eth0`
+
+`set nat source rule 10 source address 172.16.50.0/29`
+
+`set nat source rule 10 translation address masquerade`
+
+<img width="881" height="146" alt="image" src="https://github.com/user-attachments/assets/4af45e90-6cd7-4048-a429-4abe2ad74e5d" />
+
+`set nat source rule 20 outbound-interface name eth0`
+
+`set nat source rule 20 source address 172.16.150.0/24`
+
+`set nat source rule 20 translation address masquerade`
+
+<img width="887" height="150" alt="image" src="https://github.com/user-attachments/assets/38f374fb-f0a6-4c98-8e4e-38cc26a94c9e" />
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
+### STEP 3 — Default route + DNS
+
+`set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
+
+`set system name-server 10.0.17.2`
+
+
+
+
+
+
+
+
 
