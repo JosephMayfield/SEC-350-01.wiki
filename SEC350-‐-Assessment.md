@@ -114,12 +114,89 @@ Commit
 
 `exit`
 
+### STEP 3 — Default route + DNS + verify (edge01)
 
+Back into config
 
+`configure`
 
+Set gateway
 
+`set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
 
+Set DNS
 
+`set system name-server 10.0.17.2`
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
+( I Already Did This x_x) Sorry!
+
+**Test routing**
+
+Ping gateway
+
+`ping 10.0.17.2`
+
+<img width="759" height="227" alt="image" src="https://github.com/user-attachments/assets/170dd5b1-8369-4c02-a44e-5d9384d52734" />
+
+(Success 😃)
+
+Check interfaces
+
+`show interfaces`
+
+You should see:
+
+<img width="837" height="209" alt="image" src="https://github.com/user-attachments/assets/33824b14-e35b-46a4-99df-7fc7c4d31b3f" />
+
+####STEP 4 — Configure nginx networking
+
+**4.1 — Check VM network first (VERY IMPORTANT)**
+
+Open nginx VM settings → Network Adapter
+
+It must be:
+
+<img width="400" height="25" alt="image" src="https://github.com/user-attachments/assets/c603b11e-b0c8-475a-bb84-effc6774bc6c" />
+
+**SEC350-DMZ**
+
+NOT WAN
+
+NOT LAN
+
+NOT NAT
+
+If wrong → fix it before continuing.
+
+**4.2 — Login to nginx**
+
+Open terminal and edit netplan
+
+`sudo nano /etc/netplan/00-installer-config.yaml`
+
+Put exactly this:
+
+<img width="257" height="136" alt="image" src="https://github.com/user-attachments/assets/0f8b63fb-3cf3-46f7-9a1f-6373dde3d94b" />
+
+Save
+
+`CTRL+X`
+
+`Y`
+
+`ENTER`
+
+Apply
+
+`sudo netplan apply`
 
 
 
