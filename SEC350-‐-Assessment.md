@@ -1,0 +1,87 @@
+## Your Systems
+
+<img width="298" height="96" alt="image" src="https://github.com/user-attachments/assets/2d2789b7-d365-4fa1-a1b1-6d4ff0748241" />
+
+## New Passwords
+
+<img width="624" height="131" alt="image" src="https://github.com/user-attachments/assets/3c162ca5-8ce7-42f9-b001-ce1b34aeeb64" />
+
+## Overview
+
+<img width="654" height="500" alt="image" src="https://github.com/user-attachments/assets/03201d8c-c254-43d4-85e2-106272100a66" />
+
+* RW is gone; reuse that WAN IP address for Traveler
+* FW1 is gone; reuse WAN IP for Edge01 and configure interfaces just as you did for FW1
+* Web01 is history; replaced with a new Nginx web server using same IP as Web01
+* You have a new server to assign DHCP addresses within the LAN (pick your own IP in the LAN segment)
+* WKS01 obtains a leased IP from DHCP
+
+## Network Assignments
+
+You will see your new systems in the IP Assignments spreadsheet  on the home page of our Canvas shell (likely next to the old ones).  Be very careful with your WAN ip addresses (edge01's eth0 interface and Travelers interface).  Use your assigned IP and no one else's.
+
+<img width="1376" height="147" alt="image" src="https://github.com/user-attachments/assets/6e37056f-8d57-4703-8388-c2aa9bf00a20" />
+
+## edge01 - Network Configuration
+
+Add three network interfaces; one for WAN, LAN, and DMZ. On the WAN interface, the upstream gateway and DNS should be assigned to the class gateway: 10.0.17.2
+
+## edge01 routing requirements
+
+* Set your Hostname to edge01-your name
+* Configure gateway, dns and all three ip addresses
+* Set NAT source rules so that DMZ and LAN hosts are masqueraded by the WAN interface, don't forget to include the MGMT source network
+* Forward DNS requests from DMZ and LAN interfaces and their networks.  Don't forget to also accept MGMT traffic.
+* on edge01 Add RIP, advertising the DMZ Network (you may need to restart fw-mgmt for this relationship to work)
+
+### STEP 1 — Configure edge01 interfaces (VyOS)
+
+ Login to edge01
+
+`configure`
+
+**Set hostname**
+
+`set system host-name edge01-joseph`
+
+<img width="434" height="43" alt="image" src="https://github.com/user-attachments/assets/14d5aaae-59f1-4ead-b19e-7958faf9258b" />
+
+**WAN (eth0)**
+
+`set interfaces ethernet eth0 address 10.0.17.125/24`
+
+<img width="612" height="32" alt="image" src="https://github.com/user-attachments/assets/e08d40c6-3390-4795-9576-efd3adeb32b1" />
+
+`set protocols static route 0.0.0.0/0 next-hop 10.0.17.2`
+
+<img width="669" height="24" alt="image" src="https://github.com/user-attachments/assets/f0bb90df-fc6f-4151-9ee9-cfb8048146f8" />
+
+`set system name-server 10.0.17.2`
+
+<img width="392" height="41" alt="image" src="https://github.com/user-attachments/assets/6b7bd208-abfb-4843-875b-d3bf358237f2" />
+
+**DMZ (eth1)**
+
+`set interfaces ethernet eth1 address 172.16.50.2/29`
+
+<img width="627" height="31" alt="image" src="https://github.com/user-attachments/assets/264649fa-a705-4bfa-b60f-9f7559baaab0" />
+
+**LAN (eth2)**
+
+`set interfaces ethernet eth2 address 172.16.150.2/24`
+
+<img width="634" height="30" alt="image" src="https://github.com/user-attachments/assets/6d80d4b0-f85a-4e62-b894-b8d481cf25d2" />
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
+stop here and make sure `show interfaces` works.
+
+<img width="468" height="421" alt="image" src="https://github.com/user-attachments/assets/8ca10093-c224-4649-a72f-17ce361485f3" />
+
+
