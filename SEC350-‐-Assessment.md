@@ -184,7 +184,7 @@ Open terminal and edit netplan
 
 Put exactly this:
 
-<img width="257" height="136" alt="image" src="https://github.com/user-attachments/assets/0f8b63fb-3cf3-46f7-9a1f-6373dde3d94b" />
+<img width="618" height="180" alt="image" src="https://github.com/user-attachments/assets/2307b197-85ee-4d81-afc5-22fc049de1bd" />
 
 Save
 
@@ -198,6 +198,60 @@ Apply
 
 `sudo netplan apply`
 
+### 4.3 — Test connection to firewall
 
+`ping 172.16.50.2`
 
+<img width="419" height="183" alt="image" src="https://github.com/user-attachments/assets/3109c612-05de-4d8e-8a76-337b36ee53e3" />
 
+(Success 😃)
+
+### 4.4 — Test internet (must work before firewall)
+
+`ping champlain.edu`
+
+<img width="389" height="134" alt="image" src="https://github.com/user-attachments/assets/d47e73d6-16fa-4fda-8e85-d758c0f9ce0a" />
+
+(Success 😃)
+
+This is required before firewall rules.
+
+## STEP 5 — Install nginx
+
+Still on nginx
+
+`sudo apt update`
+
+<img width="498" height="61" alt="image" src="https://github.com/user-attachments/assets/cf6ca65d-bda1-4623-b0b8-9af6da8407ec" />
+
+`sudo apt install nginx -y`
+
+<img width="615" height="186" alt="image" src="https://github.com/user-attachments/assets/2f5b2b05-3508-468c-8866-1ed3fce4ccf6" />
+
+Remove default page
+
+`sudo rm /var/www/html/index.nginx-debian.html`
+
+Create page
+
+`sudo nano /var/www/html/index.html`
+
+Put
+
+**nginx-joseph**
+
+Save
+
+Restart nginx
+
+`sudo systemctl restart nginx`
+
+Test
+
+`curl localhost`
+
+Must show nginx-joseph
+
+<img width="349" height="60" alt="image" src="https://github.com/user-attachments/assets/bd216c65-04de-4cb0-81a4-c5e161960e9c" />
+
+## STEP 6 — Configure traveler network
