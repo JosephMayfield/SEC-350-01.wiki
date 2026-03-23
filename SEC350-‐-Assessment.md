@@ -320,7 +320,117 @@ Must show nginx page.
 
 <img width="926" height="141" alt="image" src="https://github.com/user-attachments/assets/fefd16ae-fcdb-4093-b9df-a056e9928436" />
 
-### NEXT = STEP 8 ZONES (hard part)
+### STEP 8 — Zones + WAN→DMZ firewall (one commit)
+
+On edge01:
+
+`configure`
+
+**Create WAN→DMZ ruleset**
+
+`set firewall ipv4 name WAN-TO-DMZ default-action drop`
+
+
+`set firewall ipv4 name WAN-TO-DMZ rule 10 action accept`
+
+`set firewall ipv4 name WAN-TO-DMZ rule 10 state established`
+
+`set firewall ipv4 name WAN-TO-DMZ rule 10 state related`
+
+`set firewall ipv4 name WAN-TO-DMZ rule 20 action accept`
+
+`set firewall ipv4 name WAN-TO-DMZ rule 20 protocol tcp`
+
+`set firewall ipv4 name WAN-TO-DMZ rule 20 destination address 172.16.50.3`
+
+`set firewall ipv4 name WAN-TO-DMZ rule 20 destination port 80`
+
+<img width="723" height="338" alt="image" src="https://github.com/user-attachments/assets/4d193e4b-51c1-4be7-846e-ab9d599cfc8f" />
+
+**Create DMZ→WAN ruleset (add now so return traffic works)**
+
+`set firewall ipv4 name DMZ-TO-WAN default-action drop`
+
+`set firewall ipv4 name DMZ-TO-WAN rule 10 action accept`
+
+`set firewall ipv4 name DMZ-TO-WAN rule 10 state established`
+
+`set firewall ipv4 name DMZ-TO-WAN rule 10 state related`
+
+`set firewall ipv4 name DMZ-TO-WAN rule 20 action accept`
+
+`set firewall ipv4 name DMZ-TO-WAN rule 20 protocol icmp`
+
+<img width="719" height="209" alt="image" src="https://github.com/user-attachments/assets/d1420533-cdab-4a60-87bc-9eb60ddcf11e" />
+
+**Create zones**
+
+`set firewall zone WAN interface eth0`
+
+`set firewall zone DMZ interface eth1`
+
+`set firewall zone LAN interface eth2`
+
+<img width="518" height="105" alt="image" src="https://github.com/user-attachments/assets/dd3a03d7-826d-4ec4-aa96-a75f0a1bcb94" />
+
+**Attach rules**
+
+`set firewall zone DMZ from WAN firewall name WAN-TO-DMZ`
+
+`set firewall zone WAN from DMZ firewall name DMZ-TO-WAN`
+
+<img width="703" height="52" alt="image" src="https://github.com/user-attachments/assets/b0bea6dc-e323-41d6-a720-4983d4782c76" />
+
+Commit everything at once
+
+`commit`
+
+`save`
+
+`exit`
+
+<img width="251" height="89" alt="image" src="https://github.com/user-attachments/assets/3d38f45f-380e-4362-9586-af27c9c68abd" />
+
+Test
+
+From traveler:
+
+http://10.0.17.125
+
+<img width="356" height="142" alt="image" src="https://github.com/user-attachments/assets/6200280b-dba6-4cb5-8703-807b5be0e1ae" />
+
+### STEP 9 — WAN → LAN firewall
+
+On edge01:
+
+`configure`
+
+**Create ruleset**
+
+`set firewall ipv4 name WAN-TO-LAN default-action drop`
+
+`set firewall ipv4 name WAN-TO-LAN rule 10 action accept`
+
+`set firewall ipv4 name WAN-TO-LAN rule 10 state established`
+
+`set firewall ipv4 name WAN-TO-LAN rule 10 state related`
+
+<img width="720" height="180" alt="image" src="https://github.com/user-attachments/assets/5f00b3f6-ea3d-4029-9fd4-3b57222c7df8" />
+
+**Attach to zone**
+
+`set firewall zone LAN from WAN firewall name WAN-TO-LAN`
+
+<img width="690" height="41" alt="image" src="https://github.com/user-attachments/assets/fe2ad6a1-6262-430e-839f-089a8db5f8d9" />
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
 
 
 
