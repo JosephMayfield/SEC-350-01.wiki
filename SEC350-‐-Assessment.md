@@ -260,4 +260,79 @@ On traveler
 
 Set manually:
 
+IP
+
+`10.0.17.25`
+
+Mask
+
+`255.255.255.0`
+
+Gateway
+
+`10.0.17.2`
+
+DNS
+
+`10.0.17.2`
+
+<img width="369" height="425" alt="image" src="https://github.com/user-attachments/assets/589f693c-f624-40b6-8008-b726b7e15f53" />
+
+Test
+
+`ping 10.0.17.125`
+
+Must work.
+
+<img width="435" height="229" alt="image" src="https://github.com/user-attachments/assets/f19ffe79-8427-42f9-9c81-4adc1363ce91" />
+
+### STEP 7 — Port forwarding (edge01)
+
+On edge01
+
+`configure`
+
+`set nat destination rule 100 inbound-interface name eth0`
+
+`set nat destination rule 100 protocol tcp`
+
+`set nat destination rule 100 destination port 80`
+
+`set nat destination rule 100 translation address 172.16.50.3`
+
+`set nat destination rule 100 translation port 80`
+
+<img width="956" height="275" alt="image" src="https://github.com/user-attachments/assets/88da0bc2-8952-4414-a229-82b781911240" />
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
+Test from traveler browser
+
+**http://10.0.17.125**
+
+Must show nginx page.
+
+<img width="926" height="141" alt="image" src="https://github.com/user-attachments/assets/fefd16ae-fcdb-4093-b9df-a056e9928436" />
+
+### NEXT = STEP 8 ZONES (hard part)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
