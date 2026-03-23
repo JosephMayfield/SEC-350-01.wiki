@@ -320,6 +320,10 @@ Must show nginx page.
 
 <img width="926" height="141" alt="image" src="https://github.com/user-attachments/assets/fefd16ae-fcdb-4093-b9df-a056e9928436" />
 
+## Deliverable 1 (nginx sudo + ping)
+
+<img width="633" height="194" alt="image" src="https://github.com/user-attachments/assets/a71dcbee-cdc3-4e58-89c2-721ceadc0196" />
+
 ### STEP 8 — Zones + WAN→DMZ firewall (one commit)
 
 On edge01:
@@ -430,6 +434,89 @@ Commit
 `save`
 
 `exit`
+
+**Test after STEP 9**
+
+Test browser again:
+
+http://10.0.17.125
+
+Test ping from traveler:
+
+<img width="433" height="136" alt="image" src="https://github.com/user-attachments/assets/e6da0dc6-b364-4e64-8da0-39fdf65e0740" />
+
+ping 10.0.17.125
+
+<img width="483" height="230" alt="image" src="https://github.com/user-attachments/assets/23edd9d4-4cef-43a2-aa46-43798eaddf01" />
+
+### STEP 10 — LAN → WAN firewall
+
+On edge01:
+
+`configure`
+
+**Create ruleset**
+
+`set firewall ipv4 name LAN-TO-WAN default-action accept`
+
+<img width="721" height="57" alt="image" src="https://github.com/user-attachments/assets/f11cbc05-da8b-4ad4-9f88-3adecb0bf1d7" />
+
+**Attach to zone**
+
+`set firewall zone WAN from LAN firewall name LAN-TO-WAN`
+
+<img width="719" height="52" alt="image" src="https://github.com/user-attachments/assets/0ccf11ed-c8a0-4378-821d-3c0ece1428dc" />
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
+### STEP 11 — DNS Forwarding on edge01
+
+On edge01:
+
+`configure`
+
+Add DNS forwarding for LAN + DMZ
+
+`set service dns forwarding listen-address 172.16.150.2`
+
+`set service dns forwarding listen-address 172.16.50.2`
+
+`set service dns forwarding allow-from 172.16.150.0/24`
+
+`set service dns forwarding allow-from 172.16.50.0/29`
+
+<img width="721" height="154" alt="image" src="https://github.com/user-attachments/assets/7af92305-67fc-4c4c-928a-4a0e07c83faa" />
+
+Use class DNS upstream:
+
+`set service dns forwarding name-server 10.0.17.2`
+
+<img width="721" height="53" alt="image" src="https://github.com/user-attachments/assets/59b79a17-a261-4358-8323-2e9916a8e224" />
+
+Commit
+
+`commit`
+
+`save`
+
+`exit`
+
+<img width="303" height="80" alt="image" src="https://github.com/user-attachments/assets/5e0ac16c-24da-4dc7-bcd5-a48dd9286466" />
+
+
+
+
+
+
+
+
+
 
 
 
