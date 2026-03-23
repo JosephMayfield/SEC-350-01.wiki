@@ -255,3 +255,9 @@ Must show nginx-joseph
 <img width="349" height="60" alt="image" src="https://github.com/user-attachments/assets/bd216c65-04de-4cb0-81a4-c5e161960e9c" />
 
 ## STEP 6 — Configure traveler network
+
+On traveler
+
+Set manually:
+
+
