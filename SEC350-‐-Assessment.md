@@ -22,9 +22,34 @@ You will see your new systems in the IP Assignments spreadsheet  on the home pag
 
 <img width="1376" height="147" alt="image" src="https://github.com/user-attachments/assets/6e37056f-8d57-4703-8388-c2aa9bf00a20" />
 
+### edge01 setup
+
 Login on **edge01**
 
-vyos
+<img width="832" height="232" alt="image" src="https://github.com/user-attachments/assets/3e79ca4f-d81e-44f0-8754-33e879d79d1f" />
+
+First thing to do is setup hostname
+
+<img width="512" height="277" alt="image" src="https://github.com/user-attachments/assets/c6fabfe9-3c32-44e4-8dcc-4b41e46fc7ef" />
+
+Run the reboot command to apply the new hostname and commands you ran
+
+Username should now be edge01-joseph
+
+<img width="827" height="264" alt="image" src="https://github.com/user-attachments/assets/7e4366a0-e811-4dd2-a852-2b69832f1f4d" />
+
+Now, let's set up the interfaces
+
+<img width="719" height="307" alt="image" src="https://github.com/user-attachments/assets/7654f2d3-8667-4f53-8ef7-35f72bad04ce" />
+
+Now, set up routing
+
+
+
+
+
+
+
 
 
 
