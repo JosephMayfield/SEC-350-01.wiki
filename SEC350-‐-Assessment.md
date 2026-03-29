@@ -22,7 +22,7 @@ You will see your new systems in the IP Assignments spreadsheet  on the home pag
 
 <img width="1376" height="147" alt="image" src="https://github.com/user-attachments/assets/6e37056f-8d57-4703-8388-c2aa9bf00a20" />
 
-### edge01 setup
+## edge01 setup
 
 Login on **edge01**
 
@@ -38,23 +38,23 @@ Username should now be edge01-joseph
 
 <img width="827" height="264" alt="image" src="https://github.com/user-attachments/assets/7e4366a0-e811-4dd2-a852-2b69832f1f4d" />
 
-Now, let's set up the interfaces
+### Now, let's set up the interfaces
 
 <img width="719" height="307" alt="image" src="https://github.com/user-attachments/assets/7654f2d3-8667-4f53-8ef7-35f72bad04ce" />
 
-Now, set up routing
+### Now, set up routing
 
 <img width="720" height="283" alt="image" src="https://github.com/user-attachments/assets/a6152d7e-3e53-40fe-8d62-4e00cdbd52a6" />
 
-Now, let's set up DNS Forwarding
+### Now, let's set up DNS Forwarding
 
 <img width="721" height="399" alt="image" src="https://github.com/user-attachments/assets/00c8b200-adae-47ff-a9f9-f89e13e072fa" />
 
-Now we will  set up SSH
+### Now we will  set up SSH
 
 <img width="609" height="140" alt="image" src="https://github.com/user-attachments/assets/2fb3321e-efe1-4a68-91c3-8277e88fe232" />
 
-Now we will do the Firewall rules
+### Now we will do the Firewall rules
 
 **DMZ -> LAN**
 
@@ -67,6 +67,40 @@ Now we will do the Firewall rules
 **LAN -> DMZ**
 
 <img width="722" height="303" alt="image" src="https://github.com/user-attachments/assets/0a6224bd-d14e-4da3-a300-016b65b3b97c" />
+
+<img width="723" height="227" alt="image" src="https://github.com/user-attachments/assets/bccd56de-fe6c-43ea-a8d3-00d2a2d1e630" />
+
+**LAN -> WAN**
+
+<img width="721" height="112" alt="image" src="https://github.com/user-attachments/assets/aa6a642d-0797-4599-9bc0-f3eac5d0d9e4" />
+
+**WAN -> DMZ**
+
+<img width="720" height="342" alt="image" src="https://github.com/user-attachments/assets/6af94af1-1c01-4191-954c-44c1f79d64e9" />
+
+<img width="721" height="182" alt="image" src="https://github.com/user-attachments/assets/2ea905b2-b14e-4bab-97a1-31f02cbb9171" />
+
+**WAN -> LAN**
+
+<img width="720" height="247" alt="image" src="https://github.com/user-attachments/assets/114eae5f-ca46-49be-b7c0-55441e8393e4" />
+
+### Setting up NAT rules
+
+<img width="721" height="404" alt="image" src="https://github.com/user-attachments/assets/fe7b46e2-f9e8-4fee-86f7-03818c313a0d" />
+
+<img width="722" height="179" alt="image" src="https://github.com/user-attachments/assets/4e741305-5d0b-42e6-962a-b1ddcb58f2c7" />
+
+<img width="722" height="179" alt="image" src="https://github.com/user-attachments/assets/d757995d-cfb0-4393-a22b-75eebcaedc62" />
+
+<img width="719" height="294" alt="image" src="https://github.com/user-attachments/assets/4d5c1ac4-7669-400f-acec-890215a0bffc" />
+
+### Setting up Zone policies
+
+<img width="1017" height="566" alt="image" src="https://github.com/user-attachments/assets/6d461eec-76ea-4bdc-9dd2-afbf5975ee02" />
+
+
+
+
 
 
 
