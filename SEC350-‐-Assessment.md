@@ -122,6 +122,122 @@ Add a new user
 
 <img width="445" height="211" alt="image" src="https://github.com/user-attachments/assets/dbeee243-34e6-4f86-ad52-dc0d1de11b09" />
 
+Now, lets set up the network
+
+<img width="318" height="69" alt="image" src="https://github.com/user-attachments/assets/6edd45ac-101e-4c09-b2d3-52a6798dbdd6" />
+
+Put this into the netplan file
+
+<img width="295" height="329" alt="image" src="https://github.com/user-attachments/assets/d3b52a63-6802-4a15-9ce0-084253a0dbbf" />
+
+**CHANGE VERSIONS TO VERSION**
+
+`sudo netplan apply`
+
+Set the hostname
+
+`sudo hostnamectl set-hostname nginx01-(yourname)`
+
+Reboot
+
+<img width="128" height="97" alt="image" src="https://github.com/user-attachments/assets/76f50436-5ba8-4400-8be2-f67cf1c15958" />
+
+Now ping 8.8.8.8
+
+<img width="541" height="214" alt="image" src="https://github.com/user-attachments/assets/ca86ab5c-d7d6-4657-93a4-70977e9dd72e" />
+
+# Deliverable 1.  Nginx:  Screenshot showing the current user's group (id command) and a successful ping from nginx to champlain.edu similar to the one below.  The user should be a member of the sudo group. (Note, this is before your firewall zones are active)
+
+<img width="532" height="173" alt="image" src="https://github.com/user-attachments/assets/9204bdfb-d2d6-4c43-b52e-0f3d3ffa743a" />
+
+### Setting up webpage on nginx01
+
+`sudo apt update`
+
+<img width="594" height="96" alt="image" src="https://github.com/user-attachments/assets/eb19dfe5-36dd-4b88-81d5-7273d4fc7b4d" />
+
+`Sudo apt install -y nginx`
+
+<img width="1061" height="686" alt="image" src="https://github.com/user-attachments/assets/ad583984-1fd3-474c-b2c6-152a70ca6f3c" />
+
+`Sudo systemctl enable nginx`
+
+<img width="864" height="52" alt="image" src="https://github.com/user-attachments/assets/ff04fd40-f097-4e94-a4b9-41df3abc5278" />
+
+`Sudo systemctl start nginx`
+
+<img width="424" height="30" alt="image" src="https://github.com/user-attachments/assets/20fe528d-ec1e-4220-8832-d696b2e4fb3f" />
+
+`Sudo systemctl status nginx`
+
+<img width="1060" height="252" alt="image" src="https://github.com/user-attachments/assets/aa949250-33e2-4755-8320-46e0d3dcb267" />
+
+`Cd /var/www/html`
+
+<img width="608" height="28" alt="image" src="https://github.com/user-attachments/assets/1a44a72e-a2e2-4732-9f01-c9f0440fa99d" />
+
+(Delete whatever is in there and then make a new page called index.html)
+
+<img width="859" height="188" alt="image" src="https://github.com/user-attachments/assets/7b248332-e46a-4ad9-aec9-aedb743e3ed4" />
+
+Let's take a break from nginx01 and go to traveler
+
+## Traveler Setup
+
+Create a Snapshot
+
+<img width="626" height="24" alt="image" src="https://github.com/user-attachments/assets/8e8adc28-edd5-49eb-93cd-75107e275b3f" />
+
+Set the Network device to WAN if you haven't already 
+
+<img width="398" height="26" alt="image" src="https://github.com/user-attachments/assets/124de7aa-c915-40a7-8694-fb7767302758" />
+
+When logged in setup the IP configurations
+
+<img width="399" height="452" alt="image" src="https://github.com/user-attachments/assets/a4e8fedf-b04f-4c40-a869-ddca200b64ce" />
+
+Rename the PC
+
+<img width="682" height="300" alt="image" src="https://github.com/user-attachments/assets/e99cf356-8980-4792-b22e-1592f6a95da7" />
+
+Restart your VM
+
+Create a new User and put it into the **Admin** and **User Groups**
+
+<img width="402" height="380" alt="image" src="https://github.com/user-attachments/assets/df1ea6ce-e610-44f7-bae0-4412eb39f5fc" />
+
+Sign in as the new user
+
+# Deliverable 2.  Screenshot demonstrating port forwarding from your eth0 address on edge01 (10.0.17.XX) to nginx from Traveler similar to the one below.  Also show that your system is named appropriately and that you have a named user.
+
+<img width="894" height="792" alt="image" src="https://github.com/user-attachments/assets/fa787ea5-7b48-40a1-a3dc-8c80d62fa500" />
+
+## Wazuh setup
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
