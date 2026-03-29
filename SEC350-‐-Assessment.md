@@ -44,6 +44,34 @@ Now, let's set up the interfaces
 
 Now, set up routing
 
+<img width="720" height="283" alt="image" src="https://github.com/user-attachments/assets/a6152d7e-3e53-40fe-8d62-4e00cdbd52a6" />
+
+Now, let's set up DNS Forwarding
+
+<img width="721" height="399" alt="image" src="https://github.com/user-attachments/assets/00c8b200-adae-47ff-a9f9-f89e13e072fa" />
+
+Now we will  set up SSH
+
+<img width="609" height="140" alt="image" src="https://github.com/user-attachments/assets/2fb3321e-efe1-4a68-91c3-8277e88fe232" />
+
+Now we will do the Firewall rules
+
+**DMZ -> LAN**
+
+<img width="720" height="357" alt="image" src="https://github.com/user-attachments/assets/2bd39149-90b9-44f7-9a76-8de689f2fe70" />
+
+**DMZ -> WAN**
+
+<img width="719" height="147" alt="image" src="https://github.com/user-attachments/assets/f3e2f2ad-8ed6-4e9b-ad96-b55174be7402" />
+
+**LAN -> DMZ**
+
+<img width="722" height="303" alt="image" src="https://github.com/user-attachments/assets/0a6224bd-d14e-4da3-a300-016b65b3b97c" />
+
+
+
+
+
 
 
 
