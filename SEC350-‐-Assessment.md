@@ -98,6 +98,40 @@ Username should now be edge01-joseph
 
 <img width="1017" height="566" alt="image" src="https://github.com/user-attachments/assets/6d461eec-76ea-4bdc-9dd2-afbf5975ee02" />
 
+### Forgot to add this below
+
+<img width="1026" height="275" alt="image" src="https://github.com/user-attachments/assets/228027a8-9c26-46de-b420-eb31e1080f2d" />
+
+For now, edge01 is all set up...
+
+## Setting up NGINX
+
+Take a snapshot of your VM
+
+<img width="200" height="21" alt="image" src="https://github.com/user-attachments/assets/ed21ce1f-3a57-4e4d-8298-075321a99bed" />
+
+Set the network adapter to the DMZ network
+
+<img width="402" height="27" alt="image" src="https://github.com/user-attachments/assets/ed19f78e-06f7-4045-8e35-769b987115b6" />
+
+Boot up the NGINX VM and Login
+
+<img width="508" height="160" alt="image" src="https://github.com/user-attachments/assets/45d68357-eef3-476b-8d50-cd7803f97913" />
+
+Add a new user
+
+<img width="445" height="211" alt="image" src="https://github.com/user-attachments/assets/dbeee243-34e6-4f86-ad52-dc0d1de11b09" />
+
+
+
+
+
+
+
+
+
+
+
 
 
 
