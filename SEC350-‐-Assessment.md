@@ -214,6 +214,21 @@ Sign in as the new user
 
 ## Wazuh setup
 
+Go to your Wazuh VM
+
+Remove Web01 from the Wazuh Manager
+
+<img width="624" height="645" alt="image" src="https://github.com/user-attachments/assets/8e629de9-b701-48c2-a21f-295045df1e0b" />
+
+On Wazuh run:
+
+`Sudo systemctl restart wazuh-manager`
+
+Switch to NGINX01
+
+
+
+
 
 
 
