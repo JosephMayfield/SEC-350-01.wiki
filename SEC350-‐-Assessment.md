@@ -226,6 +226,49 @@ On Wazuh run:
 
 Switch to NGINX01
 
+run these commands and then `sudo apt install wazuh-agent`
+
+<img width="1270" height="866" alt="image" src="https://github.com/user-attachments/assets/1db00928-09ed-480f-a27a-f13320ce8025" />
+
+Sudo nano /var/ossec/etc/ossec.conf
+
+Change the Address to the IP Address of Wazuh
+
+<img width="1276" height="831" alt="image" src="https://github.com/user-attachments/assets/56d0c831-f164-4888-aad5-5c94688620f2" />
+
+Then run this command
+
+<img width="687" height="136" alt="image" src="https://github.com/user-attachments/assets/bf314c4b-40ff-4a0f-94a4-f8e6421698f7" />
+
+`Sudo systemctl enable wazuh-agent.`
+
+`Sudo systemctl start wazuh-agent.`
+
+<img width="1053" height="65" alt="image" src="https://github.com/user-attachments/assets/aa1ed271-fe97-49e5-8f05-9876af06c449" />
+
+Switch to Wazuh
+
+<img width="576" height="166" alt="image" src="https://github.com/user-attachments/assets/aac1a281-f762-4644-8b03-23940fa130c1" />
+
+Above verifies that nginx is active as an agent of Wazuh
+
+# Deliverable 3.  Screenshot on wazuh that shows an invalid ssh user attempting to login to nginx similar to the one below.
+
+<img width="1278" height="865" alt="image" src="https://github.com/user-attachments/assets/ce63de59-2de4-4ce0-ab0d-bfc8093b09a2" />
+
+# Deliverable 4.  Screenshot from mgmt01 that shows a ssh session to nginx.
+
+<img width="1281" height="865" alt="image" src="https://github.com/user-attachments/assets/e9566a02-39f3-42f7-b8e1-2a445bdb03ff" />
+
+
+
+
+
+
+
+
+
+
 
 
 
