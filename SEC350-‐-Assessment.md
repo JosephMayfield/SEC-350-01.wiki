@@ -347,6 +347,30 @@ Go to Command Prompt and type:
 
 <img width="1610" height="983" alt="image" src="https://github.com/user-attachments/assets/19b042e8-2ace-4b32-aa2d-77fc14ae5417" />
 
+Go back to **dhcp01**
+
+Add the Wazuh GPG key
+
+`curl -s https://packages.wazuh.com/key/GPG-KEY-WAZUH | sudo apt-key add -`
+
+Add the Wazuh repository
+
+echo "deb https://packages.wazuh.com/4.x/apt/ stable main" | sudo tee /etc/apt/sources.list.d/wazuh.list
+
+`sudo apt update`
+
+`sudo apt install wazuh-agent -y`
+
+then go to **mgmt01**
+
+Go to your Wazuh Manager
+
+# Deliverable 7.  On wazuh, display an agent based security event for dhcp.  You should repeat the invalid user test you did earlier.
+
+<img width="1209" height="793" alt="image" src="https://github.com/user-attachments/assets/271c3449-b87c-40bf-85f2-c89aee1f0629" />
+
+
+
 
 
 
