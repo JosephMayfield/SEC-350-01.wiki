@@ -260,6 +260,36 @@ Above verifies that nginx is active as an agent of Wazuh
 
 <img width="1281" height="865" alt="image" src="https://github.com/user-attachments/assets/e9566a02-39f3-42f7-b8e1-2a445bdb03ff" />
 
+## DMZ to WAN Drop
+
+Nginx is not allowed to surf the internet.  From nginx, attempt to curl https://champlain.edu
+
+The following test should fail due to firewall restrictions:
+nginx->https->champlain.edu
+
+<img width="1918" height="568" alt="image" src="https://github.com/user-attachments/assets/4214bfc7-eef2-4ab7-9696-456fa9b2829a" />
+
+## DHCP Setup
+
+Install a DHCP server on the LAN segment, you can choose your own unused IP in the 172.16.150.0/24 range.  DHCP options should include
+
+Set the Network Device to **LAN**
+
+<img width="396" height="24" alt="image" src="https://github.com/user-attachments/assets/82d82d4e-82a2-49a3-8a43-e8449d8b8b63" />
+
+* an IP range of 172.16.150.100-172.16.150.150
+* a router of 172.16.150.2
+* a dns server of 172.16.150.2
+
+
+
+
+
+
+
+
+
+
 
 
 
