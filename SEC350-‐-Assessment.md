@@ -287,7 +287,7 @@ Type:
 
 `sudo nano /etc/netplan/50-cloud-init.yaml`
 
-<img width="1020" height="432" alt="image" src="https://github.com/user-attachments/assets/71fdc84c-56cb-4750-8b45-267b98ed6075" />
+<img width="605" height="254" alt="image" src="https://github.com/user-attachments/assets/2765078d-1ae6-430a-a31b-575d29b9a4e9" />
 
 `sudo netplan apply`
 
@@ -345,7 +345,9 @@ Go to Command Prompt and type:
 
 `ipconfig /all`
 
-<img width="914" height="606" alt="image" src="https://github.com/user-attachments/assets/c996bbb6-1016-493e-aefe-720f254b15ea" />
+<img width="1610" height="983" alt="image" src="https://github.com/user-attachments/assets/19b042e8-2ace-4b32-aa2d-77fc14ae5417" />
+
+
 
 
 
