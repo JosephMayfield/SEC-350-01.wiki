@@ -335,15 +335,19 @@ Go to **IPV4 Properties** and make these changes:
 
 <img width="370" height="426" alt="image" src="https://github.com/user-attachments/assets/67572cdb-ea72-4594-9cae-ce3a10251331" />
 
+# Deliverable 6 Provide a screenshot similar to the one below that shows your DHCP server information similar to the screenshot below.
+
 Go to Command Prompt and type:
 
 `ipconfig /release`
 
 `ipconfig /renew`
 
-`ipconfig /al`
+`ipconfig /all`
 
 <img width="914" height="606" alt="image" src="https://github.com/user-attachments/assets/c996bbb6-1016-493e-aefe-720f254b15ea" />
+
+
 
 
 
