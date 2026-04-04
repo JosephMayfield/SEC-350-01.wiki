@@ -267,6 +267,8 @@ Nginx is not allowed to surf the internet.  From nginx, attempt to curl https://
 The following test should fail due to firewall restrictions:
 nginx->https->champlain.edu
 
+# Deliverable 5.  Provide a screenshot showing a DMZ-to-WAN drop message where the protocol is TCP, DPT=443 and the Destination is the IP presumably associated with champlain.edu
+
 <img width="1918" height="568" alt="image" src="https://github.com/user-attachments/assets/4214bfc7-eef2-4ab7-9696-456fa9b2829a" />
 
 ## DHCP Setup
@@ -280,6 +282,95 @@ Set the Network Device to **LAN**
 * an IP range of 172.16.150.100-172.16.150.150
 * a router of 172.16.150.2
 * a dns server of 172.16.150.2
+
+Type:
+
+`sudo nano /etc/netplan/50-cloud-init.yaml`
+
+<img width="1020" height="432" alt="image" src="https://github.com/user-attachments/assets/71fdc84c-56cb-4750-8b45-267b98ed6075" />
+
+`sudo netplan apply`
+
+**Ping Test**
+
+ping -c 3 172.16.150.2
+
+<img width="610" height="240" alt="image" src="https://github.com/user-attachments/assets/086659d6-d6bb-4cf0-a74a-7ab16e01c812" />
+
+`sudo apt update`
+
+**sudo apt install isc-dhcp-server -y**
+
+<img width="1555" height="855" alt="image" src="https://github.com/user-attachments/assets/98c3a77f-d70c-4d4a-a72a-4187167f4e20" />
+
+**Type:**
+
+`sudo nano /etc/resolv.conf`
+
+<img width="928" height="479" alt="image" src="https://github.com/user-attachments/assets/e8294464-c81d-4fea-bf35-961a3ed50dae" />
+
+**Save it**
+
+Type:
+
+`sudo nano /etc/dhcp/dhcpd.conf`
+
+Scroll all the way to the bottom and type:
+
+<img width="285" height="101" alt="image" src="https://github.com/user-attachments/assets/4a6043fd-0b2b-4c6b-804f-1aade04e6e47" />
+
+* Ctrl + O 
+
+* Ctrl + X
+
+`sudo systemctl restart isc-dhcp-server`
+
+`sudo systemctl status isc-dhcp-server`
+
+<img width="802" height="281" alt="image" src="https://github.com/user-attachments/assets/40fd7ad6-07bb-4c80-a099-d5e712e728cb" />
+
+Go to **wks01**
+
+Go to **IPV4 Properties** and make these changes:
+
+<img width="370" height="426" alt="image" src="https://github.com/user-attachments/assets/67572cdb-ea72-4594-9cae-ce3a10251331" />
+
+Go to Command Prompt and type:
+
+`ipconfig /release`
+
+`ipconfig /renew`
+
+`ipconfig /al`
+
+<img width="914" height="606" alt="image" src="https://github.com/user-attachments/assets/c996bbb6-1016-493e-aefe-720f254b15ea" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
