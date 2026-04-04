@@ -254,7 +254,7 @@ Above verifies that nginx is active as an agent of Wazuh
 
 # Deliverable 3.  Screenshot on wazuh that shows an invalid ssh user attempting to login to nginx similar to the one below.
 
-<img width="1278" height="865" alt="image" src="https://github.com/user-attachments/assets/ce63de59-2de4-4ce0-ab0d-bfc8093b09a2" />
+<img width="1280" height="798" alt="image" src="https://github.com/user-attachments/assets/5ab2e304-00c9-4b4d-93a4-f0fb087ce5f2" />
 
 # Deliverable 4.  Screenshot from mgmt01 that shows a ssh session to nginx.
 
