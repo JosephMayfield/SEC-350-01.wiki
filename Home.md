@@ -44,11 +44,11 @@
 
 ## Week 7
 
-
-
+[Lab 7 || Assessment Prep](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-7-%7C%7C-Assessment-Prep)
 ## Week 8
 
 [Assesment](https://github.com/JosephMayfield/SEC-350-01/wiki/SEC350-%E2%80%90-Assessment)
+
 
 
 
