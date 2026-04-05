@@ -369,6 +369,50 @@ Go to your Wazuh Manager
 
 <img width="1209" height="793" alt="image" src="https://github.com/user-attachments/assets/271c3449-b87c-40bf-85f2-c89aee1f0629" />
 
+## Traveler->jump passwordless ssh
+
+# Deliverable 8.  Demonstrate that you can functionally ssh into jump using an RSA keypair.
+
+(WILL FIGURE THIS OUT IN THE FUTURE)
+
+# Deliverable 9.  Demonstrate that wks01 can browse to nginx.  Provide a screenshot similar to the one below.
+
+<img width="860" height="351" alt="image" src="https://github.com/user-attachments/assets/a7f00d3c-4cec-4bc2-9385-8ee505eca9dc" />
+
+# Deliverable 10.  Provide a link to your edge01 configuration on github.  Your firewall will be evaluated for correctness and thoroughness.  Your firewall should be formatted as plaintext using the vyos configuration routine shown below.  This is the only github requirement.
+
+go to **edge01**
+
+type:
+
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack" | less
+
+NOT:
+
+show configuration commands | grep -v "syslog global\|ntp\|login\|console\|config\|hw-id\|loopback\|conntrack"
+
+<img width="769" height="427" alt="image" src="https://github.com/user-attachments/assets/d244d5a2-eaf7-419e-86e7-a0d14633151b" />
+
+<img width="764" height="426" alt="image" src="https://github.com/user-attachments/assets/dfb2edfa-0f82-4d5f-96a5-00ad63c8d856" />
+
+<img width="766" height="426" alt="image" src="https://github.com/user-attachments/assets/711ae006-3ddc-4717-b55d-e0d80bf5ed2d" />
+
+<img width="766" height="425" alt="image" src="https://github.com/user-attachments/assets/d044933b-c768-4d8d-b29f-ff140099dc35" />
+
+<img width="768" height="253" alt="image" src="https://github.com/user-attachments/assets/13d7e549-6e73-4a4f-870a-06b3509e6aa1" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
