@@ -59,6 +59,16 @@
 
 ## Connect
 
+<img width="512" height="321" alt="image" src="https://github.com/user-attachments/assets/88c7aa33-592d-4ed5-af96-f667fd799e93" />
+
+**Type your User and Password**
+
+<img width="577" height="426" alt="image" src="https://github.com/user-attachments/assets/3891f142-02fe-4266-897d-1421c33d22d4" />
+
+**Success**
+
+<img width="1924" height="983" alt="image" src="https://github.com/user-attachments/assets/6e89d6c0-ae16-4528-b9e4-e96362020e4b" />
+
 
 
 
