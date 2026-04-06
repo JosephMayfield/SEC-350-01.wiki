@@ -1,13 +1,5 @@
 # Lab 09 || Adhoc VPN with SSH
 
-
-
-
-
-
-
-
-
 ## Configure edge01 (DMZ ↔ LAN)
 
 **Add DMZ → LAN rule**
@@ -57,7 +49,7 @@
 
 ## Create SSH Tunnel
 
-<img width="830" height="452" alt="image" src="https://github.com/user-attachments/assets/4154cb01-af19-4030-afd1-2dd6a523306e" />
+<img width="1039" height="833" alt="image" src="https://github.com/user-attachments/assets/a2be44be-b93b-46e6-b880-a35018436771" />
 
 ## Open RDP
 
