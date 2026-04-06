@@ -57,7 +57,7 @@
 
 ## Create SSH Tunnel
 
-<img width="898" height="453" alt="image" src="https://github.com/user-attachments/assets/11ebba7f-c990-4729-9597-f6743ad4585a" />
+<img width="830" height="452" alt="image" src="https://github.com/user-attachments/assets/4154cb01-af19-4030-afd1-2dd6a523306e" />
 
 ## Open RDP
 
