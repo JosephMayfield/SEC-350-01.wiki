@@ -83,7 +83,12 @@ VM: **MGMT Firewall (VyOS)**
 
 Create PORT GROUPS
 
-TCP:
+**TCP:**
+
+[TCP PORT GROUPS](https://github.com/JosephMayfield/SEC-350-01/blob/main/tcpfirewallportgroups)
+
+**UDP:**
+
 
 
 
