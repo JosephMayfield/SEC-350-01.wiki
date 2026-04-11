@@ -79,21 +79,21 @@ VM: **MGMT Firewall (VyOS)**
 
 `configure`
 
-<img width="378" height="86" alt="image" src="https://github.com/user-attachments/assets/954c639d-66bf-4cec-bd06-ce90152b027a" />
+**TCP GROUP**
 
-Create PORT GROUPS
+[tcpgroup](https://github.com/JosephMayfield/SEC-350-01/blob/main/TCP%20GROUP)
 
-**TCP:**
+**UDP GROUP**
 
-[TCP PORT GROUPS](https://github.com/JosephMayfield/SEC-350-01/blob/main/tcpfirewallportgroups)
+[udpgroup](https://github.com/JosephMayfield/SEC-350-01/blob/main/UDP%20GROUP)
 
-**UDP:**
 
-[UDP PORT GROUPS](https://github.com/JosephMayfield/SEC-350-01/blob/main/udpfirewallportgroup)
 
-Create RULES
 
-**LAN → MGMT:**
+
+
+
+
 
 
 
