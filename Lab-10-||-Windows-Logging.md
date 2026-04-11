@@ -4,7 +4,7 @@
 
 Bootup **MGMT02** and Login
 
-### Step 1 — Install AD DS Role
+### Step 1 — INSTALL AD + DNS
 
 Open:
 
@@ -16,56 +16,81 @@ Click
 
 **Add Roles and Features**
 
-<img width="297" height="57" alt="image" src="https://github.com/user-attachments/assets/389fc12f-b8db-400c-b7e0-b2960f2acec0" />
+<img width="238" height="27" alt="image" src="https://github.com/user-attachments/assets/11fc98ad-fd60-45e7-8b16-5023fe6af7bd" />
 
-Go through the wizard:
+* Active Directory Domain Services
 
-* **Role-based → Next**
-* **Select server → Next**
+* DNS Server (CRITICAL)
 
-Check:
+* Group Policy Management
 
-**Active Directory Domain Services**
+<img width="545" height="224" alt="image" src="https://github.com/user-attachments/assets/f9cbed45-74a2-4591-8ddf-3403d687e579" />
 
-<img width="245" height="15" alt="image" src="https://github.com/user-attachments/assets/807abece-11c3-4f1e-8709-b63ee567a345" />
+<img width="546" height="28" alt="image" src="https://github.com/user-attachments/assets/02ae572c-9167-46de-9190-ba1017569ac3" />
 
 Click:
 
-**Add Features → Next → Install**
+**Next → Install**
 
-<img width="739" height="561" alt="image" src="https://github.com/user-attachments/assets/2026847c-3e1e-4459-9198-3dcb477ce323" />
-
-### Step 2 — Promote to Domain Controller
-
-After install finishes:
+<img width="580" height="327" alt="image" src="https://github.com/user-attachments/assets/8e1565da-ecae-4d99-9208-024369934f33" />
 
 Click:
 
 **Promote this server to a domain controller**
 
-<img width="427" height="203" alt="image" src="https://github.com/user-attachments/assets/32213f4e-94a2-4d2c-abcf-dfe60e2a4145" />
+<img width="355" height="158" alt="image" src="https://github.com/user-attachments/assets/600c8e57-022f-40f8-915d-a4c612b6b7bf" />
 
 Choose:
 
 **Add a new forest**
 
-Domain name:
+Domain:
 
-**(yourname).local**
+**(yourdomain.local)**
 
-<img width="790" height="227" alt="image" src="https://github.com/user-attachments/assets/f902bdd9-909a-49eb-9da5-1c2765bceebb" />
+<img width="495" height="173" alt="image" src="https://github.com/user-attachments/assets/f40c089c-5d8b-455e-8adc-7485566257c4" />
 
 Set:
 
-**DSRM password (WRITE THIS DOWN)**
+DSRM password
 
-**Click through defaults → Install**
+**Click through defaults → Install → Reboot**
 
-<img width="884" height="408" alt="image" src="https://github.com/user-attachments/assets/08509e38-5f7a-4e3f-9f76-ab67eeaa85c1" />
+<img width="755" height="461" alt="image" src="https://github.com/user-attachments/assets/5feadaf3-c24b-4323-b9d8-6946edc75f57" />
 
-The server will reboot
 
-<img width="939" height="692" alt="image" src="https://github.com/user-attachments/assets/6e80df4b-2650-4d23-98a4-2fff8604b429" />
+### Step 2 - FIX NETWORK PROFILE (VERY IMPORTANT)
+
+VM: **MGMT02**
+
+<img width="390" height="414" alt="image" src="https://github.com/user-attachments/assets/2ed31d3f-5b9d-4ddc-aadb-e5a01a5528a9" />
+
+Make sure that this is set right, then ping both DNS
+
+* `ping 172.16.200.2`
+
+* `ping 127.0.0.1`
+
+<img width="526" height="509" alt="image" src="https://github.com/user-attachments/assets/19400e34-cdef-4c51-999c-5e14b331ee45" />
+
+### Step 3 - CONFIGURE FIREWALL (MGMT FIREWALL ONLY)
+
+VM: **MGMT Firewall (VyOS)**
+
+`configure`
+
+<img width="378" height="86" alt="image" src="https://github.com/user-attachments/assets/954c639d-66bf-4cec-bd06-ce90152b027a" />
+
+Create PORT GROUPS
+
+TCP:
+
+
+
+
+
+
+
 
 
 
