@@ -91,6 +91,12 @@ Create PORT GROUPS
 
 [UDP PORT GROUPS](https://github.com/JosephMayfield/SEC-350-01/blob/main/udpfirewallportgroup)
 
+Create RULES
+
+**LAN → MGMT:**
+
+
+
 
 
 
