@@ -97,6 +97,76 @@ Once you added all these ports you can check to ensure that wks01 can see using 
 
 ### Step 4 - Join wks1 to Domain
 
+Apply This to DNS
+
+<img width="498" height="567" alt="image" src="https://github.com/user-attachments/assets/fa8e92bc-a299-4df7-8dc2-cd9ca7a30bde" />
+
+Click OK
+
+Go back to Control Panel
+
+<img width="952" height="477" alt="image" src="https://github.com/user-attachments/assets/a5f4877c-ca5e-4b32-bc90-f540a28e22b7" />
+
+Go to System and Security
+
+<img width="371" height="125" alt="image" src="https://github.com/user-attachments/assets/5e11db98-5d3f-4eeb-a7d5-76fc77dc7169" />
+
+Go to System 
+
+<img width="543" height="74" alt="image" src="https://github.com/user-attachments/assets/d0a76a49-d46c-4ba9-87da-a3435147dc03" />
+
+Go to Here:
+
+<img width="710" height="185" alt="image" src="https://github.com/user-attachments/assets/639b67fe-a88b-4716-8d58-90e5b283c1dc" />
+
+Go to change settings
+
+Click Change
+
+<img width="513" height="584" alt="image" src="https://github.com/user-attachments/assets/afec7d93-cf48-4dfb-92f6-a1cf801d9173" />
+
+put in (yourname.local)
+
+<img width="399" height="483" alt="image" src="https://github.com/user-attachments/assets/317f7bc8-7ce5-41c1-a2dc-d07703470d2b" />
+
+Click OK
+
+<img width="567" height="369" alt="image" src="https://github.com/user-attachments/assets/90ee4b34-44f4-4834-9d5d-a26d8cb74f65" />
+
+Add **Domain Admin** of **MGMT02** and Password
+
+<img width="351" height="188" alt="image" src="https://github.com/user-attachments/assets/e6e52108-1a2d-4b39-858e-a39bb348e555" />
+
+Success!
+
+<img width="351" height="188" alt="image" src="https://github.com/user-attachments/assets/de73863c-9a60-47ab-8918-905c329bd22f" />
+
+It will prompt to restart
+
+<img width="438" height="230" alt="image" src="https://github.com/user-attachments/assets/96132007-4873-49d5-8987-62ad770ebc58" />
+
+Login via your **MGMT02 Domain Admin User**
+
+`whoami`
+
+`ipconfig /all`
+
+## Deliverable 1.  Install Active Directory Domain Services on mgmt02. Join wks1 to your new domain. Provide a screenshot showing a whoami and an ipconfig /all on wsk1 that indicates you are logged in as a domain user-adm account.
+
+<img width="1278" height="978" alt="image" src="https://github.com/user-attachments/assets/0af3d899-6421-448a-996f-4c04140682fb" />
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
