@@ -95,6 +95,12 @@ VM: **MGMT Firewall (VyOS)**
 
 [MGMT2LAN](https://github.com/JosephMayfield/SEC-350-01/blob/main/MGMT2LAN)
 
+* `commit`
+
+* `save`
+
+
+
 
 
 
