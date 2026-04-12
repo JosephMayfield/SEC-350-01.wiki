@@ -54,6 +54,10 @@
 
 [Lab 09 || Adhoc VPN with SSH](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-09-%7C%7C-Adhoc-VPN-with-SSH)
 
+## Week 10
+
+[Lab 10](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-10-%7C%7C-Windows-Logging)
+
 
 
 
