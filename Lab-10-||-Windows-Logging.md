@@ -247,13 +247,37 @@ Run the **Agent Configuration Interface**
 ## Deliverable 5.  RDP from wks1 to mgmt02 using your valid domain user-adm credentials.  Find the event that shows that connection.
 
 
+<img width="1184" height="305" alt="image" src="https://github.com/user-attachments/assets/2c6b1ee8-be50-4726-892c-9e200f2ed93e" />
 
 
 ## Deliverable 6.  Do the RDP test again, but use incorrect credentials.  Make sure to show that this was a remote login. Include the source address or hostname.
 
+<img width="1198" height="271" alt="image" src="https://github.com/user-attachments/assets/5435ba53-86af-4406-918a-42bb3e9ba059" />
+
 ## Deliverable 7.  Provide a link to a technical journal entry that describes 
 * the changes required to your firewall or your dhcp server to allow wks1 to become a member of your domain.
 * any issues you overcame like getting the wazuh agent installer copied over to mgmt02
+
+In this lab, I successfully joined wks1 to the joseph.local Active Directory domain hosted on mgmt02 by configuring proper DNS and firewall settings across segmented networks.
+
+The most important requirement was setting the DNS on wks1 to point to the domain controller (172.16.200.11). Without correct DNS, the workstation could not locate the domain controller or resolve necessary SRV records for authentication.
+
+On the MGMT firewall (VyOS), I configured rules to allow Active Directory traffic between the LAN (172.16.150.0/24) and MGMT (172.16.200.0/28) networks. This included allowing ports for DNS, Kerberos, LDAP, SMB, RPC, and dynamic RPC ranges. I used port-groups (AD-TCP and AD-UDP) to simplify rule management and applied them in both directions (LAN-to-MGMT and MGMT-to-LAN).
+
+A major issue I encountered was that firewall rules were initially created but not applied to the interfaces. This prevented any communication between networks. Once I applied the rules to the correct interfaces, connectivity was restored and the domain join succeeded.
+
+Additional issues included DNS misconfiguration and missing SRV record resolution, which were resolved by restarting Netlogon and re-registering DNS on mgmt02. I also corrected an incorrect DNS suffix that was interfering with domain resolution.
+
+After resolving these issues, I successfully:
+
+* Joined wks1 to the domain
+* Logged in with a domain user
+* Performed RDP from wks1 to mgmt02
+* Verified both successful (Event ID 4624) and failed (Event ID 4625) login events in Wazuh
+
+Overall, this lab demonstrated the importance of proper DNS configuration, firewall rule application, and network connectivity when working with Active Directory in a segmented environment.
+
+
 
 
 
