@@ -75,6 +75,14 @@ Make sure that this is set right, then ping both DNS
 
 ### Step 3 - CONFIGURE FIREWALL (MGMT FIREWALL ONLY)
 
+**LAN_to_MGMT**
+
+[LAN_to_MGMT](https://github.com/JosephMayfield/SEC-350-01/blob/main/LAN_to_MGMT)
+
+**MGMT_to_LAN**
+
+[MGMT_to_LAN](https://github.com/JosephMayfield/SEC-350-01/blob/main/MGMT_to_LAN)
+
 
 
 
