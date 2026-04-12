@@ -238,9 +238,15 @@ Run the **Agent Configuration Interface**
 
 ## Deliverable 3.  Login to a regular domain user account yourname@yourdomain on wks1. This should be a successfully valid connection.  You should be able find the workstation login event within the events for the wks1 agent.
 
+<img width="1432" height="515" alt="image" src="https://github.com/user-attachments/assets/56f059fc-9bd4-40f1-929a-83eaa184a761" />
+
 ## Deliverable 4.  Login to a junk account ‘eviluser@yourdomain’ on wks1.  This should fail. Find the event where data.win.eventdata.targetUserName=eviluser
 
+<img width="1456" height="753" alt="image" src="https://github.com/user-attachments/assets/3009408e-0efa-460d-bbac-d2e73f169e0b" />
+
 ## Deliverable 5.  RDP from wks1 to mgmt02 using your valid domain user-adm credentials.  Find the event that shows that connection.
+
+
 
 
 ## Deliverable 6.  Do the RDP test again, but use incorrect credentials.  Make sure to show that this was a remote login. Include the source address or hostname.
