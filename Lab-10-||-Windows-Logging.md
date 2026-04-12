@@ -75,6 +75,8 @@ Make sure that this is set right, then ping both DNS
 
 ### Step 3 - CONFIGURE FIREWALL (MGMT FIREWALL ONLY)
 
+VM: **FWMGMT**
+
 **LAN_to_MGMT**
 
 [LAN_to_MGMT](https://github.com/JosephMayfield/SEC-350-01/blob/main/LAN_to_MGMT)
@@ -96,6 +98,8 @@ Once you added all these ports you can check to ensure that wks01 can see using 
 <img width="577" height="189" alt="image" src="https://github.com/user-attachments/assets/9ee5919f-01d3-47f8-a449-90f1a6740a83" />
 
 ### Step 4 - Join wks1 to Domain
+
+VM: **WKS01**
 
 Apply This to DNS
 
@@ -154,6 +158,102 @@ Login via your **MGMT02 Domain Admin User**
 ## Deliverable 1.  Install Active Directory Domain Services on mgmt02. Join wks1 to your new domain. Provide a screenshot showing a whoami and an ipconfig /all on wsk1 that indicates you are logged in as a domain user-adm account.
 
 <img width="1278" height="978" alt="image" src="https://github.com/user-attachments/assets/0af3d899-6421-448a-996f-4c04140682fb" />
+
+### Step 5 - Install Wazuh Agent
+
+VM: **WKS01**
+
+Run this in **Powershell**
+
+Invoke-WebRequest -Uri https://packages.wazuh.com/4.x/windows/wazuh-agent-4.3.11-1.msi -OutFile ${env:tmp}\wazuh-agent-4.3.11.msi; msiexec.exe /i ${env:tmp}\wazuh-agent-4.3.11.msi WAZUH_MANAGER='172.16.200.10' WAZUH_REGISTRATION_SERVER='172.16.200.10' WAZUH_AGENT_GROUP='windows' 
+
+**(Remove the \q in the command, for some odd reason, it will now output what commands are supposed to do)**
+
+Click **I Accept the terms in the License Agreement**
+
+<img width="612" height="479" alt="image" src="https://github.com/user-attachments/assets/154f0273-f1bd-428d-9dd6-691c5398863d" />
+
+**Install**
+
+<img width="563" height="410" alt="image" src="https://github.com/user-attachments/assets/c94f51f7-d445-41b2-a2c4-9a6608cdde89" />
+
+Click Yes
+
+<img width="617" height="478" alt="image" src="https://github.com/user-attachments/assets/befb9e1e-4335-45c0-97cf-f0d53299a694" />
+
+Save it via this command
+
+<img width="1050" height="88" alt="image" src="https://github.com/user-attachments/assets/e1b2894f-75e7-43f0-a44c-dccd2e1da018" />
+
+Run the Agent configuration interface
+
+`NET START WazuhSvc`
+
+<img width="565" height="222" alt="image" src="https://github.com/user-attachments/assets/46626cdb-534b-40a5-855b-3525430b9d2a" />
+
+**Finish**
+
+WK: WKS01
+
+* Open RDP
+* In the RDP login screen, click Show Options
+* Go to the Local Resources tab
+* Click More under Local devices and resources
+* Expand Drives and check your C: drive
+* Then connect to mgmt02
+
+Go to your file explorer while your are rdped into mgmt02
+
+<img width="387" height="121" alt="image" src="https://github.com/user-attachments/assets/b5fa1295-fd07-4d3a-a650-7dbbd112bed0" />
+
+Click on what the image shows above
+
+This allows us to drag-and-drop the file over to mgmt02.
+
+Then we can run this modified command:
+
+<img width="1049" height="58" alt="image" src="https://github.com/user-attachments/assets/c76fcf4e-e20e-4a0b-a1f8-82534864c840" />
+
+**Install**
+
+<img width="613" height="474" alt="image" src="https://github.com/user-attachments/assets/f77cca04-d209-46b6-bb06-362afb5d0879" />
+
+Run the **Agent Configuration Interface**
+
+<img width="609" height="477" alt="image" src="https://github.com/user-attachments/assets/4020baaa-21fb-43ba-b8a0-4e85c08cd0e5" />
+
+**Finish**
+
+<img width="396" height="347" alt="image" src="https://github.com/user-attachments/assets/435f5f95-a9d6-45fd-bd8e-467059dfcbfd" />
+
+**Save**
+
+<img width="392" height="102" alt="image" src="https://github.com/user-attachments/assets/4c40e85b-7581-45fd-869e-1cb664035736" />
+
+## Deliverable 2.  Figure out how to install Wazuh agents on wks1 and mgmt02, remembering MGMT does not enjoy the same internet connectivity as LAN.  Provide a screenshot similar to the one below that shows these agents are registered with Wazuh.  Make sure to create a new Agent. 
+
+<img width="1272" height="855" alt="image" src="https://github.com/user-attachments/assets/7291afef-918c-4c04-98b6-00e2d531699d" />
+
+**Conduct the following tests.  For each test, identify the event within Wazuh, providing a screenshot of the associated raw event:**
+
+## Deliverable 3.  Login to a regular domain user account yourname@yourdomain on wks1. This should be a successfully valid connection.  You should be able find the workstation login event within the events for the wks1 agent.
+
+## Deliverable 4.  Login to a junk account ‘eviluser@yourdomain’ on wks1.  This should fail. Find the event where data.win.eventdata.targetUserName=eviluser
+
+## Deliverable 5.  RDP from wks1 to mgmt02 using your valid domain user-adm credentials.  Find the event that shows that connection.
+
+
+## Deliverable 6.  Do the RDP test again, but use incorrect credentials.  Make sure to show that this was a remote login. Include the source address or hostname.
+
+## Deliverable 7.  Provide a link to a technical journal entry that describes 
+* the changes required to your firewall or your dhcp server to allow wks1 to become a member of your domain.
+* any issues you overcame like getting the wazuh agent installer copied over to mgmt02
+
+
+
+
+
+
 
 
 
