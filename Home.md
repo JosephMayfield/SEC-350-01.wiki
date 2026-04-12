@@ -56,7 +56,7 @@
 
 ## Week 10
 
-[Lab 10](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-10-%7C%7C-Windows-Logging)
+[Lab 10.1 || Wuzah - and Windows Logging ](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-10-%7C%7C-Windows-Logging)
 
 
 
