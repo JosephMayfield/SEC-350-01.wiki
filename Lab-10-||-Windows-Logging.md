@@ -75,29 +75,11 @@ Make sure that this is set right, then ping both DNS
 
 ### Step 3 - CONFIGURE FIREWALL (MGMT FIREWALL ONLY)
 
-VM: **MGMT Firewall (VyOS)**
 
-`configure`
 
-**TCP**
 
-[TCP](https://github.com/JosephMayfield/SEC-350-01/blob/main/TCP%20GROUP)
 
-**UDP**
 
-[UDP](https://github.com/JosephMayfield/SEC-350-01/blob/main/UDP%20GROUP)
-
-**LAN → MGMT (ADD THESE)**
-
-[LAN2MGMT](https://github.com/JosephMayfield/SEC-350-01/tree/main)
-
-**MGMT → LAN (ADD THESE)**
-
-[MGMT2LAN](https://github.com/JosephMayfield/SEC-350-01/blob/main/MGMT2LAN)
-
-* `commit`
-
-* `save`
 
 
 
