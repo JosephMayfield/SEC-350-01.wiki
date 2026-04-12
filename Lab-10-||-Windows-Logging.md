@@ -79,9 +79,22 @@ Make sure that this is set right, then ping both DNS
 
 [LAN_to_MGMT](https://github.com/JosephMayfield/SEC-350-01/blob/main/LAN_to_MGMT)
 
+`Commit`
+
+`Save`
+
 **MGMT_to_LAN**
 
+`Commit`
+
+`Save`
+
 [MGMT_to_LAN](https://github.com/JosephMayfield/SEC-350-01/blob/main/MGMT_to_LAN)
+
+
+
+
+
 
 
 
