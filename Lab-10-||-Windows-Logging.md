@@ -79,13 +79,30 @@ VM: **MGMT Firewall (VyOS)**
 
 `configure`
 
-**TCP GROUP**
+**TCP**
 
-[tcpgroup](https://github.com/JosephMayfield/SEC-350-01/blob/main/TCP%20GROUP)
+[TCP](https://github.com/JosephMayfield/SEC-350-01/blob/main/TCP%20GROUP)
 
-**UDP GROUP**
+**UDP**
 
-[udpgroup](https://github.com/JosephMayfield/SEC-350-01/blob/main/UDP%20GROUP)
+[UDP](https://github.com/JosephMayfield/SEC-350-01/blob/main/UDP%20GROUP)
+
+**LAN → MGMT (ADD THESE)**
+
+[LAN2MGMT](https://github.com/JosephMayfield/SEC-350-01/tree/main)
+
+**MGMT → LAN (ADD THESE)**
+
+[MGMT2LAN](https://github.com/JosephMayfield/SEC-350-01/blob/main/MGMT2LAN)
+
+
+
+
+
+
+
+
+
 
 
 
