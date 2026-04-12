@@ -91,6 +91,14 @@ Make sure that this is set right, then ping both DNS
 
 [MGMT_to_LAN](https://github.com/JosephMayfield/SEC-350-01/blob/main/MGMT_to_LAN)
 
+Once you added all these ports you can check to ensure that wks01 can see using powershell: Test-NetConnection 172.16.200.11 -Port 53 or bash nc -zv 172.16.200.11 53
+
+<img width="577" height="189" alt="image" src="https://github.com/user-attachments/assets/9ee5919f-01d3-47f8-a449-90f1a6740a83" />
+
+### Step 4 - Join wks1 to Domain
+
+
+
 
 
 
