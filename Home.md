@@ -64,6 +64,7 @@ ZEEK IS NOT DONE :C
 
 ## Week 12
 
+[Final Assesment](https://github.com/JosephMayfield/SEC-350-01/wiki/Final-Assessment)
 
 
 
