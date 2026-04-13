@@ -71,6 +71,10 @@ Same Hosts using the same IPs:
 * Name resolution for every hosts except traveller
 * Confirm successful HTTPS via NGINX
 
+## Edge01 Setup
+
+
+
 
 
 
