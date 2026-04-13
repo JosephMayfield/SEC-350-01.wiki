@@ -148,12 +148,48 @@ Now we will do the Firewall rules
 <img width="1281" height="606" alt="image" src="https://github.com/user-attachments/assets/4c9b951e-c2c7-423a-bf99-55bd0843ff9a" />
 
 * `Commit`
-
 * `Save`
-
 * `Exit`
 
 **Setting up Zone policies**
+
+<img width="1278" height="706" alt="image" src="https://github.com/user-attachments/assets/8ec3f07d-d3f8-4732-891d-4c01b7d362ee" />
+
+**Forgot to include this**
+
+<img width="1281" height="337" alt="image" src="https://github.com/user-attachments/assets/afe09f3b-e195-4bee-8b95-cab2bcf207fb" />
+
+**Create a local “power user” account**
+
+<img width="1280" height="62" alt="image" src="https://github.com/user-attachments/assets/3cd89e17-3389-4afe-a08e-7e02d05551e9" />
+
+* `Commit`
+* `Save`
+* `Exit`
+
+**Verify it worked**
+
+`show configuration commands | match login`
+
+<img width="1290" height="288" alt="image" src="https://github.com/user-attachments/assets/2f4eb87a-ec2a-41af-981d-d990088f0654" />
+
+**Login to the new user you created **
+
+<img width="1278" height="612" alt="image" src="https://github.com/user-attachments/assets/60ca9cac-53de-45be-9c1d-b69a304bf8ab" />
+
+**For now, edge01 is all set up...**
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
