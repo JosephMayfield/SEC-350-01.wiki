@@ -75,13 +75,7 @@
 
 # Deliverable 2.  We have made significant changes to our network over the past few weeks. Provide a link to an updated network diagram.
 
-https://youtu.be/Zadyfhn4bfM
-
-
-
-
-
-
+<img width="1536" height="1024" alt="Corporate network diagram with SSH tunneling" src="https://github.com/user-attachments/assets/2629d8c8-aa41-44cd-9391-371543cb6075" />
 
 
 
