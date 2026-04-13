@@ -69,6 +69,18 @@
 
 <img width="1924" height="983" alt="image" src="https://github.com/user-attachments/assets/6e89d6c0-ae16-4528-b9e4-e96362020e4b" />
 
+# Deliverable 1.  Provide a link to a short google drive based video that illustrates your successful RDP connection, and also includes showing your SSH command (via PuTTY or Powershell).  Make sure to document this because it is a commonly used method to access Windows systems via a SSH jump box.
+
+[Lab 9 Adhoc VPN with SSH Recording](https://youtu.be/Zadyfhn4bfM)
+
+# Deliverable 2.  We have made significant changes to our network over the past few weeks. Provide a link to an updated network diagram.
+
+https://youtu.be/Zadyfhn4bfM
+
+
+
+
+
 
 
 
