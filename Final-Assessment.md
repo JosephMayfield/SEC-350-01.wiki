@@ -73,6 +73,127 @@ Same Hosts using the same IPs:
 
 ## Edge01 Setup
 
+Set the Networks as follows:
+
+<img width="827" height="77" alt="image" src="https://github.com/user-attachments/assets/b80e84b2-7263-41b8-a9be-7f5034383425" />
+
+Boot up Edg01
+
+Login as normal
+
+<img width="832" height="232" alt="image" src="https://github.com/user-attachments/assets/06c85bb4-d862-463e-ab51-45aca9482710" />
+
+First thing to do is set up the hostname
+
+<img width="720" height="251" alt="image" src="https://github.com/user-attachments/assets/2bdac924-0c16-4cee-a197-10c1d224ffeb" />
+
+Run the reboot command to apply the new hostname and commands you ran
+
+Username should now be **edge01-joseph**
+
+<img width="735" height="266" alt="image" src="https://github.com/user-attachments/assets/68dd11c3-8c3c-4a18-b252-3041a0b6065d" />
+
+Now, let's set up the interfaces
+
+<img width="1275" height="523" alt="image" src="https://github.com/user-attachments/assets/1151d8c1-1290-498b-b3dd-548801458588" />
+
+Now, set up routing
+
+<img width="1278" height="307" alt="image" src="https://github.com/user-attachments/assets/c8e5e5a6-021c-4248-8018-63ae81030384" />
+
+Now, let's set up DNS Forwarding
+
+<img width="1277" height="638" alt="image" src="https://github.com/user-attachments/assets/4e17508a-6de9-429e-8a7e-71a6de8840ac" />
+
+Now we will set up SSH
+
+<img width="1151" height="203" alt="image" src="https://github.com/user-attachments/assets/cb53ac20-12f1-41e5-beb9-bd8a95bab5a1" />
+
+Now we will do the Firewall rules
+
+**DMZ -> LAN**
+
+<img width="720" height="357" alt="image" src="https://github.com/user-attachments/assets/5b40100a-157a-4ca7-ba75-52f2fd5ae658" />
+
+**DMZ -> WAN**
+
+<img width="1279" height="430" alt="image" src="https://github.com/user-attachments/assets/ee00f44d-c2a2-4dc8-a090-aeb28f221f23" />
+
+**LAN -> DMZ**
+
+<img width="1273" height="540" alt="image" src="https://github.com/user-attachments/assets/9a702349-5595-4de5-8902-87a57a2c1f87" />
+
+<img width="1280" height="397" alt="image" src="https://github.com/user-attachments/assets/897db843-f3e1-4489-b053-1ad41c8b5edb" />
+
+**LAN -> WAN**
+
+<img width="1246" height="151" alt="image" src="https://github.com/user-attachments/assets/78d8274e-db3d-4074-9fb6-d4c1eff95ec3" />
+
+**WAN -> DMZ**
+
+<img width="1280" height="629" alt="image" src="https://github.com/user-attachments/assets/637f5e03-cc6d-4d8f-a756-19d394d3ed09" />
+
+<img width="1275" height="438" alt="image" src="https://github.com/user-attachments/assets/0f932a7f-e54c-4486-8d99-80b6fc69392e" />
+
+**WAN -> LAN**
+
+<img width="1276" height="396" alt="image" src="https://github.com/user-attachments/assets/7131980c-a88d-4fad-83c1-067d8441c656" />
+
+**Setting up NAT rules**
+
+<img width="1280" height="639" alt="image" src="https://github.com/user-attachments/assets/a599189e-8628-456a-8fed-6ae758d11461" />
+
+<img width="1279" height="320" alt="image" src="https://github.com/user-attachments/assets/986eca12-8a31-4646-9aef-b21f4f422b2e" />
+
+<img width="1281" height="606" alt="image" src="https://github.com/user-attachments/assets/4c9b951e-c2c7-423a-bf99-55bd0843ff9a" />
+
+* `Commit`
+
+* `Save`
+
+* `Exit`
+
+**Setting up Zone policies**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
