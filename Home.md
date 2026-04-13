@@ -58,7 +58,9 @@
 
 [Lab 10.1 || Wuzah - and Windows Logging ](https://github.com/JosephMayfield/SEC-350-01/wiki/Lab-10-%7C%7C-Windows-Logging)
 
+## Week 11
 
+ZEEK IS NOT DONE :C
 
 
 
