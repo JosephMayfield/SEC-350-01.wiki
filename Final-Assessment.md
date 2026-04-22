@@ -197,6 +197,28 @@ Set the hostname
 
 `sudo hostnamectl set-hostname nginx01-(yourname)`
 
+Lets setup the network
+
+`cd /etc/netplan`
+
+<img width="573" height="29" alt="image" src="https://github.com/user-attachments/assets/36538eaf-a546-4409-90b3-4601530167ac" />
+
+`sudo nano 50-cloud-init.yaml`
+
+<img width="762" height="348" alt="image" src="https://github.com/user-attachments/assets/a2869cd4-f8e1-4f41-8dff-e3cc70a52c71" />
+
+`sudo netplan apply`
+
+<img width="877" height="249" alt="image" src="https://github.com/user-attachments/assets/966b3523-e928-414c-b6cb-15f6b2a82041" />
+
+
+
+
+
+
+
+
+
 
 
 
