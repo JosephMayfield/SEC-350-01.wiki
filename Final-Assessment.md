@@ -179,6 +179,40 @@ Now we will do the Firewall rules
 
 **For now, edge01 is all set up...**
 
+## Nginx01 Setup
+
+Set the Networks as follows:
+
+<img width="396" height="26" alt="image" src="https://github.com/user-attachments/assets/257b2b2e-b5c1-47cb-b8c5-1f173e0d800f" />
+
+Boot up Nginx01 and log in
+
+<img width="508" height="160" alt="image" src="https://github.com/user-attachments/assets/d3f28be6-c253-4018-acca-b6cf9847deea" />
+
+Add a new user
+
+<img width="445" height="211" alt="image" src="https://github.com/user-attachments/assets/faf1cff4-26c0-4bc2-9ae8-604c864c785f" />
+
+Set the hostname
+
+`sudo hostnamectl set-hostname nginx01-(yourname)`
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
