@@ -211,6 +211,17 @@ Lets setup the network
 
 <img width="877" height="249" alt="image" src="https://github.com/user-attachments/assets/966b3523-e928-414c-b6cb-15f6b2a82041" />
 
+ping the internal network
+
+<img width="553" height="196" alt="image" src="https://github.com/user-attachments/assets/f9a59670-01d4-47d5-850d-a9ea14cf5172" />
+
+Make sure nginx can't ping outside its network
+
+<img width="644" height="255" alt="image" src="https://github.com/user-attachments/assets/d3ff94ac-1cf5-4240-bdb0-6dbf959f95a9" />
+
+Good!
+
+
 
 
 
