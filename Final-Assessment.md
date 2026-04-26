@@ -177,6 +177,76 @@ Make Hostname
 
 <img width="958" height="452" alt="{57969D51-EE4E-4B2B-9442-2A365A80A9EA}" src="https://github.com/user-attachments/assets/26100e4e-c7af-4fa0-bf00-26535133c19c" />
 
+<img width="959" height="329" alt="{B8C89287-55BA-4B1E-ABD8-252625D41116}" src="https://github.com/user-attachments/assets/bb56d776-6513-402d-83b9-d129ab760f95" />
+
+## Setup NGINX
+
+Put the Network Device to **DMZ**
+
+<img width="412" height="25" alt="{F01BAD25-4A7E-4555-9436-72FA84DC716C}" src="https://github.com/user-attachments/assets/b4b85426-ffad-4138-9bfb-ce2ba47728f0" />
+
+Boot up and Login
+
+**Add a User**
+
+<img width="445" height="211" alt="image" src="https://github.com/user-attachments/assets/530aa192-bfc7-4e23-afb9-2a8772b26385" />
+
+**Now, lets set up the network**
+
+<img width="318" height="69" alt="image" src="https://github.com/user-attachments/assets/c8633a2c-f340-48e3-ab27-b170bbbeed17" />
+
+Put this into the netplan file
+
+<img width="983" height="395" alt="{0D7C7167-52BD-4F9D-9C9F-9484E1C0BDAF}" src="https://github.com/user-attachments/assets/7f33cc59-f05f-4ca8-8878-7b375e2be7b2" />
+
+`sudo netplan apply`
+
+**Hostname Setup**
+
+<img width="640" height="123" alt="{BFFC40DC-84A1-4AB6-B959-E1D6246CE02F}" src="https://github.com/user-attachments/assets/3c1ca480-253f-46e7-9e16-90fa35220101" />
+
+**We will need to update nginx so add this to Edge01**
+
+<img width="956" height="302" alt="{A58FFBB0-8B37-4023-9858-C07AC0F62263}" src="https://github.com/user-attachments/assets/8eee14ed-91f3-482b-898a-81283c29e673" />
+
+**Webpage Setup back on NGINX**
+
+* `Sudo apt update`
+
+* `Sudo apt install -y nginx`
+
+* `Sudo systemctl enable nginx`
+
+* `Sudo systemctl start nginx`
+
+* `Sudo systemctl status nginx`
+
+* `Cd /var/www/html`
+
+**The webpage file**
+
+<img width="905" height="273" alt="{64D10B76-EBCB-4CF4-B4DD-4A831B967007}" src="https://github.com/user-attachments/assets/b23cb95a-bc60-48ec-a338-7b94a6663320" />
+
+Go back to **Edge01**
+
+Include this within your FW Rules
+
+<img width="954" height="396" alt="{4AB48C0B-9CD4-42DA-8F86-0A3F9ABF49F2}" src="https://github.com/user-attachments/assets/f4ec3012-a809-4be5-affa-0f7f82af32b0" />
+
+**Nginx is not able to reach the internet anymore **
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
