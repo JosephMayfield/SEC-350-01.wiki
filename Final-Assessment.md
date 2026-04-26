@@ -77,107 +77,133 @@ Set the Networks as follows:
 
 <img width="827" height="77" alt="image" src="https://github.com/user-attachments/assets/b80e84b2-7263-41b8-a9be-7f5034383425" />
 
-Boot up Edg01
+Boot up and Login
 
-Login as normal
+**First thing to do is setup hostname**
 
-<img width="832" height="232" alt="image" src="https://github.com/user-attachments/assets/06c85bb4-d862-463e-ab51-45aca9482710" />
+<img width="600" height="299" alt="{38713DF1-39DE-4370-97CF-6305E209B193}" src="https://github.com/user-attachments/assets/6d87b05d-f5ce-4e4c-adac-f4da1b758333" />
 
-First thing to do is set up the hostname
+Username should now be edge01-joseph
 
-<img width="720" height="251" alt="image" src="https://github.com/user-attachments/assets/2bdac924-0c16-4cee-a197-10c1d224ffeb" />
+<img width="951" height="204" alt="{DB262584-3BA4-4940-BD6E-0FE5FD89611C}" src="https://github.com/user-attachments/assets/be4b81c3-4f83-46aa-977f-ee2a491c52d3" />
 
-Run the reboot command to apply the new hostname and commands you ran
+**Now, let's set up the interfaces**
 
-Username should now be **edge01-joseph**
+<img width="957" height="535" alt="{9265310C-ACD2-456C-B2CC-1B51451B919E}" src="https://github.com/user-attachments/assets/6e4fa81e-044b-4ef4-8564-0ddb5adf7ce3" />
 
-<img width="735" height="266" alt="image" src="https://github.com/user-attachments/assets/68dd11c3-8c3c-4a18-b252-3041a0b6065d" />
+**Now, set up routing**
 
-Now, let's set up the interfaces
+<img width="960" height="235" alt="{BA35F5E0-9A59-404B-981F-2261C51BD906}" src="https://github.com/user-attachments/assets/d4218f81-3851-4309-bf8c-5bb86b909689" />
 
-<img width="1275" height="523" alt="image" src="https://github.com/user-attachments/assets/1151d8c1-1290-498b-b3dd-548801458588" />
+**Now, let's set up DNS Forwarding**
 
-Now, set up routing
+<img width="958" height="366" alt="{E25E029D-9941-4FF9-8B00-D2C0516DC405}" src="https://github.com/user-attachments/assets/f8333833-7098-4722-a435-a1c0bc5da0ec" />
 
-<img width="1278" height="307" alt="image" src="https://github.com/user-attachments/assets/c8e5e5a6-021c-4248-8018-63ae81030384" />
+**Now we will set up SSH**
 
-Now, let's set up DNS Forwarding
+<img width="907" height="149" alt="{CFE4E0F7-6A02-4186-A0D6-5D43B3E826FC}" src="https://github.com/user-attachments/assets/bd19f9db-0044-448c-ba2d-9d856a9c2dbf" />
 
-<img width="1277" height="638" alt="image" src="https://github.com/user-attachments/assets/4e17508a-6de9-429e-8a7e-71a6de8840ac" />
-
-Now we will set up SSH
-
-<img width="1151" height="203" alt="image" src="https://github.com/user-attachments/assets/cb53ac20-12f1-41e5-beb9-bd8a95bab5a1" />
-
-Now we will do the Firewall rules
+**Now we will do the Firewall rules**
 
 **DMZ -> LAN**
 
-<img width="720" height="357" alt="image" src="https://github.com/user-attachments/assets/5b40100a-157a-4ca7-ba75-52f2fd5ae658" />
+<img width="720" height="357" alt="image" src="https://github.com/user-attachments/assets/2d7465e5-b769-4b23-addd-d3cdbe938a95" />
+
+**(DO DEFAULT-LOG)**
 
 **DMZ -> WAN**
 
-<img width="1279" height="430" alt="image" src="https://github.com/user-attachments/assets/ee00f44d-c2a2-4dc8-a090-aeb28f221f23" />
+<img width="958" height="198" alt="{A98EC50D-9662-462E-943B-462C551C5DC3}" src="https://github.com/user-attachments/assets/982beeee-2720-466f-80bf-61908836ccf1" />
 
 **LAN -> DMZ**
 
-<img width="1273" height="540" alt="image" src="https://github.com/user-attachments/assets/9a702349-5595-4de5-8902-87a57a2c1f87" />
+<img width="722" height="303" alt="image" src="https://github.com/user-attachments/assets/21f08740-ab1e-4bdb-84b3-9a5289dcac04" />
 
-<img width="1280" height="397" alt="image" src="https://github.com/user-attachments/assets/897db843-f3e1-4489-b053-1ad41c8b5edb" />
+**(DO DEFAULT-LOG)**
+
+<img width="957" height="304" alt="{D4DFB370-9C00-4EDE-A5C7-3D80DF156EDC}" src="https://github.com/user-attachments/assets/ec3c8372-e324-42e8-9acd-6ab25961d5c8" />
 
 **LAN -> WAN**
 
-<img width="1246" height="151" alt="image" src="https://github.com/user-attachments/assets/78d8274e-db3d-4074-9fb6-d4c1eff95ec3" />
+<img width="960" height="155" alt="{459DC549-3162-4379-8D28-5DBF932A71FA}" src="https://github.com/user-attachments/assets/83609026-902d-428f-b1c8-9c9b17df4d3e" />
 
 **WAN -> DMZ**
 
-<img width="1280" height="629" alt="image" src="https://github.com/user-attachments/assets/637f5e03-cc6d-4d8f-a756-19d394d3ed09" />
+<img width="720" height="342" alt="image" src="https://github.com/user-attachments/assets/7e0ac08a-8992-40bf-bef8-cbff3eec1dbc" />
 
-<img width="1275" height="438" alt="image" src="https://github.com/user-attachments/assets/0f932a7f-e54c-4486-8d99-80b6fc69392e" />
+**(DO DEFAULT-LOG)**
+
+<img width="958" height="247" alt="{FDD623EC-5CF3-4187-A43A-FB0EBB1623C6}" src="https://github.com/user-attachments/assets/9d5a8079-49e7-46ac-b367-a98c531d3150" />
 
 **WAN -> LAN**
 
-<img width="1276" height="396" alt="image" src="https://github.com/user-attachments/assets/7131980c-a88d-4fad-83c1-067d8441c656" />
+<img width="963" height="326" alt="{7C932E28-7045-4DEA-8A1C-43C0F21E27B7}" src="https://github.com/user-attachments/assets/ce4af442-742e-4476-9724-1ddccf234946" />
 
 **Setting up NAT rules**
 
-<img width="1280" height="639" alt="image" src="https://github.com/user-attachments/assets/a599189e-8628-456a-8fed-6ae758d11461" />
+<img width="962" height="533" alt="{498BA519-71DD-4AD9-81EE-77EB005441F5}" src="https://github.com/user-attachments/assets/ef091a2c-bf87-4e99-8cf4-99381335ffdc" />
 
-<img width="1279" height="320" alt="image" src="https://github.com/user-attachments/assets/986eca12-8a31-4646-9aef-b21f4f422b2e" />
+<img width="959" height="234" alt="{3E61E7E6-AF24-4290-BCA2-B0B319F30840}" src="https://github.com/user-attachments/assets/8669b1a6-2ef2-4198-ad5e-4e177dfb69aa" />
 
-<img width="1281" height="606" alt="image" src="https://github.com/user-attachments/assets/4c9b951e-c2c7-423a-bf99-55bd0843ff9a" />
+<img width="960" height="265" alt="{F1A297D3-927E-4859-8F02-8BC21D238F4A}" src="https://github.com/user-attachments/assets/24e82381-d666-4d09-ab82-d1804e3d5fee" />
 
-* `Commit`
-* `Save`
-* `Exit`
+<img width="958" height="437" alt="{EFC5090F-B36C-4063-9BFB-8846E6A2AF1B}" src="https://github.com/user-attachments/assets/695f3d73-0d3a-4cd6-baf7-03e96450943e" />
 
 **Setting up Zone policies**
 
-<img width="1278" height="706" alt="image" src="https://github.com/user-attachments/assets/8ec3f07d-d3f8-4732-891d-4c01b7d362ee" />
+<img width="963" height="548" alt="{78530758-3BBA-46BF-8850-0FB2EFFAD3B4}" src="https://github.com/user-attachments/assets/c2eb592c-cd02-41da-b6fd-a03244918cb1" />
 
-**Forgot to include this**
+**ICMP Rule**
 
-<img width="1281" height="337" alt="image" src="https://github.com/user-attachments/assets/afe09f3b-e195-4bee-8b95-cab2bcf207fb" />
+<img width="959" height="300" alt="{65EB7051-2FAE-4BB4-AEF3-377674BD64A8}" src="https://github.com/user-attachments/assets/37ec81f1-bf5e-4181-9457-1f17a91e5075" />
 
-**Create a local “power user” account**
+**Admin Account**
 
-<img width="1280" height="62" alt="image" src="https://github.com/user-attachments/assets/3cd89e17-3389-4afe-a08e-7e02d05551e9" />
+<img width="954" height="346" alt="{54EDF7E0-6A82-4F58-AA72-ADD9AE2872FA}" src="https://github.com/user-attachments/assets/4a3e2ffd-6abc-4370-8a92-129e1fde941a" />
 
-* `Commit`
-* `Save`
-* `Exit`
+## Setup FW-MGMT
 
-**Verify it worked**
+**Make an Account**
 
-`show configuration commands | match login`
+<img width="959" height="383" alt="{DBCCC03C-C8E2-4F4F-9828-F4C217959448}" src="https://github.com/user-attachments/assets/15a42954-58b4-4ffe-aa8b-3aeab68ae18a" />
 
-<img width="1290" height="288" alt="image" src="https://github.com/user-attachments/assets/2f4eb87a-ec2a-41af-981d-d990088f0654" />
+Make Hostname
 
-**Login to the new user you created **
+<img width="959" height="261" alt="{2AC28A3C-71FE-468C-95F3-E8EB79E3832B}" src="https://github.com/user-attachments/assets/f390907a-fcf9-469d-834c-ddb9df7f944f" />
 
-<img width="1278" height="612" alt="image" src="https://github.com/user-attachments/assets/60ca9cac-53de-45be-9c1d-b69a304bf8ab" />
+**Reboot**
 
-**For now, edge01 is all set up...**
+<img width="958" height="402" alt="{9442CFF7-4032-470E-AE9E-935B1CA130E0}" src="https://github.com/user-attachments/assets/748336e8-1cfc-463f-b2aa-5622ee98aefe" />
+
+<img width="958" height="452" alt="{57969D51-EE4E-4B2B-9442-2A365A80A9EA}" src="https://github.com/user-attachments/assets/26100e4e-c7af-4fa0-bf00-26535133c19c" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
