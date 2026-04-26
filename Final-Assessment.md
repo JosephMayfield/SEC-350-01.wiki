@@ -231,9 +231,117 @@ Go back to **Edge01**
 
 Include this within your FW Rules
 
-<img width="954" height="396" alt="{4AB48C0B-9CD4-42DA-8F86-0A3F9ABF49F2}" src="https://github.com/user-attachments/assets/f4ec3012-a809-4be5-affa-0f7f82af32b0" />
+<img width="1752" height="694" alt="image" src="https://github.com/user-attachments/assets/72ba0beb-404b-4f39-831d-d84061d4c5dd" />
 
 **Nginx is not able to reach the internet anymore **
+
+## Setup Workstation1
+
+Network Device to **LAN**
+
+<img width="399" height="24" alt="{46127D1D-F2B6-437F-B32A-DA0C01F6ECC7}" src="https://github.com/user-attachments/assets/8c571e00-ad9e-48cc-ae43-f6a0bce7f158" />
+
+Bootup and Log in
+
+* Go to Network and Sharing Center
+
+* Ethernet Properties
+
+* IPV4 Properties
+
+Network Setup
+
+<img width="893" height="615" alt="image" src="https://github.com/user-attachments/assets/0dea2bc8-1ad9-4a00-a8b0-09543be11a11" />
+
+Rename your PC
+
+<img width="866" height="634" alt="image" src="https://github.com/user-attachments/assets/b0789ffb-df8b-484f-ad90-56f4f98a23c4" />
+
+## Setup Jump
+
+**Network Device : LAN**
+
+<img width="399" height="25" alt="image" src="https://github.com/user-attachments/assets/9e154357-9e16-4d7f-bc46-17050a8e129b" />
+
+Boot Up **Jump**
+
+**Guest Account and Admin Account Setup**
+
+<img width="832" height="690" alt="image" src="https://github.com/user-attachments/assets/fd67f23c-47f2-4649-bc16-b7aefeb34f63" />
+
+**Promote the Admin User with Sudo privileges**
+
+<img width="421" height="36" alt="image" src="https://github.com/user-attachments/assets/55722d36-9bce-43c4-a1df-aacf716d6ec4" />
+
+**Lock Down the Guest account**
+
+<img width="433" height="101" alt="image" src="https://github.com/user-attachments/assets/71a546f2-f486-496b-a4c0-bb839b656295" />
+
+## MGMT02 Setup
+
+**Network Device: MGMT**
+
+<img width="400" height="25" alt="image" src="https://github.com/user-attachments/assets/5fd5cbb0-7369-4b4c-9c72-510aadd3c388" />
+
+**Boot Up MGMT02**
+
+* Go to Network and Sharing Center
+
+* Ethernet Properties
+
+* IPV4 Properties
+
+**Network Setup:**
+
+<img width="503" height="572" alt="image" src="https://github.com/user-attachments/assets/b76c0a29-a9fa-4c50-87b9-6876957866f0" />
+
+**Rename the PC**
+
+<img width="861" height="386" alt="image" src="https://github.com/user-attachments/assets/63edf00d-f2b3-405a-8325-159fd125d3a7" />
+
+**Domain Setup**
+
+Go to **Server Manager** and **Add The Roles and Features** Below:
+
+**Install**
+
+<img width="753" height="409" alt="image" src="https://github.com/user-attachments/assets/28796b21-5786-41ff-abd2-f1d10691bb81" />
+
+**Add New Forest and Root Domain**
+
+<img width="964" height="432" alt="image" src="https://github.com/user-attachments/assets/8756750e-8a93-4a85-8405-0c750f0c18ce" />
+
+Add This and the DSRM Password:
+
+<img width="945" height="476" alt="image" src="https://github.com/user-attachments/assets/d4a2a26f-c83e-44df-ba31-1f4ad5305f02" />
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
