@@ -179,47 +179,7 @@ Now we will do the Firewall rules
 
 **For now, edge01 is all set up...**
 
-## Nginx01 Setup
 
-Set the Networks as follows:
-
-<img width="396" height="26" alt="image" src="https://github.com/user-attachments/assets/257b2b2e-b5c1-47cb-b8c5-1f173e0d800f" />
-
-Boot up Nginx01 and log in
-
-<img width="508" height="160" alt="image" src="https://github.com/user-attachments/assets/d3f28be6-c253-4018-acca-b6cf9847deea" />
-
-Add a new user
-
-<img width="445" height="211" alt="image" src="https://github.com/user-attachments/assets/faf1cff4-26c0-4bc2-9ae8-604c864c785f" />
-
-Set the hostname
-
-`sudo hostnamectl set-hostname nginx01-(yourname)`
-
-Lets setup the network
-
-`cd /etc/netplan`
-
-<img width="573" height="29" alt="image" src="https://github.com/user-attachments/assets/36538eaf-a546-4409-90b3-4601530167ac" />
-
-`sudo nano 50-cloud-init.yaml`
-
-<img width="762" height="348" alt="image" src="https://github.com/user-attachments/assets/a2869cd4-f8e1-4f41-8dff-e3cc70a52c71" />
-
-`sudo netplan apply`
-
-<img width="877" height="249" alt="image" src="https://github.com/user-attachments/assets/966b3523-e928-414c-b6cb-15f6b2a82041" />
-
-ping the internal network
-
-<img width="553" height="196" alt="image" src="https://github.com/user-attachments/assets/f9a59670-01d4-47d5-850d-a9ea14cf5172" />
-
-Make sure nginx can't ping outside its network
-
-<img width="644" height="255" alt="image" src="https://github.com/user-attachments/assets/d3ff94ac-1cf5-4240-bdb0-6dbf959f95a9" />
-
-Good!
 
 
 
