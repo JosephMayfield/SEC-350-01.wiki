@@ -375,6 +375,112 @@ Save this command
 
 ## Wazuh Continue
 
+## Jump Continue
+
+<img width="878" height="390" alt="image" src="https://github.com/user-attachments/assets/729f7b9e-5c5f-4ba3-8746-083be6d0e856" />
+
+`sudo netplan apply`
+
+<img width="808" height="245" alt="image" src="https://github.com/user-attachments/assets/e58706ea-9774-49ee-b624-90fcc2cc1c40" />
+
+**Install Wazuh on Jump**
+
+* `cd /tmp`
+* `curl -sO https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.3.11-1_amd64.deb`
+* `ls`
+
+**Install**
+
+`sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='FinalAssessment' dpkg -i wazuh-agent_4.3.11-1_amd64.deb`
+
+* `sudo systemctl daemon-reload`
+* `sudo systemctl enable wazuh-agent`
+* `sudo systemctl start wazuh-agent`
+* `sudo systemctl status wazuh-agent`
+
+<img width="1226" height="784" alt="image" src="https://github.com/user-attachments/assets/0be55169-d9ab-4428-ac65-f6997c82870e" />
+
+## Back to Nginx
+
+**Make sure to open up the firewall rule to allow it to install then revert back to that blocked nginx firewall rule**
+
+**Install Wazuh on Nginx**
+
+* `cd /tmp`
+* `curl -sO https://packages.wazuh.com/4.x/apt/pool/main/w/wazuh-agent/wazuh-agent_4.3.11-1_amd64.deb`
+* `ls`
+
+**Install**
+
+`sudo WAZUH_MANAGER='172.16.200.10' WAZUH_AGENT_GROUP='FinalAssessment' dpkg -i wazuh-agent_4.3.11-1_amd64.deb`
+
+* `sudo systemctl daemon-reload`
+* `sudo systemctl enable wazuh-agent`
+* `sudo systemctl start wazuh-agent`
+* `sudo systemctl status wazuh-agent`
+
+<img width="1196" height="807" alt="image" src="https://github.com/user-attachments/assets/813da5a0-c93d-43a6-9b1e-1914d26ddd7a" />
+
+## Setup Travler 
+
+**Network Device: WAN**
+
+<img width="397" height="29" alt="image" src="https://github.com/user-attachments/assets/cc368fc6-e7c5-4ecf-b172-e8927a3093e8" />
+
+Go to **Network Sharing Center** and **Internet Protocol Version 4**
+
+<img width="395" height="452" alt="image" src="https://github.com/user-attachments/assets/efa7e230-bf76-4ba7-b4c1-ae2644788760" />
+
+Change PC Name
+
+<img width="680" height="300" alt="image" src="https://github.com/user-attachments/assets/df8635fe-ba93-409c-855a-aca0fec42a93" />
+
+Create Admin User & Non-Admin User
+
+<img width="239" height="41" alt="image" src="https://github.com/user-attachments/assets/2f20edcc-1094-42d4-96cd-d8ba8217c2c4" />
+
+<img width="257" height="91" alt="image" src="https://github.com/user-attachments/assets/12630078-979e-4933-b59b-d36c7660769c" />
+
+**Now let's test the Travler SSH - Jump - Nginx**
+
+**Go to PowerShell **
+
+( We had to stop here for this. My vm is having issues)
+
+## Back to Wazuh Installs Now on Windows
+
+Go to the Wazuh Web UI
+
+<img width="645" height="480" alt="image" src="https://github.com/user-attachments/assets/30432060-94f7-4a54-813c-988ecc981db8" />
+
+Remember this code:
+
+<img width="697" height="79" alt="image" src="https://github.com/user-attachments/assets/9795baca-8cbd-4a99-9907-87834f1c4e42" />
+
+**Run it on powershell**
+
+<img width="842" height="86" alt="image" src="https://github.com/user-attachments/assets/ad29d6d3-894a-4abf-ad76-b807ab0fc765" />
+
+**Then **
+
+<img width="145" height="46" alt="image" src="https://github.com/user-attachments/assets/3b0a56b4-4dd5-4dec-a756-1d3fa2c96815" />
+
+**Run it on Powershell**
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
