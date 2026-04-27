@@ -473,6 +473,14 @@ Remember this code:
 
 **Do the same thing but on Mgmt02**
 
+<img width="839" height="162" alt="image" src="https://github.com/user-attachments/assets/322dc60c-5950-4333-ae52-b3740852e6ca" />
+
+## Setup MGMT01 Then Wazuh Install
+
+**Network Device: LAN**
+
+**Boot Up and Logi
+
 
 
 
