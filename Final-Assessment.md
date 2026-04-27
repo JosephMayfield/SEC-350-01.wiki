@@ -479,7 +479,34 @@ Remember this code:
 
 **Network Device: LAN**
 
-**Boot Up and Logi
+**Boot Up and Login**
+
+<img width="521" height="507" alt="image" src="https://github.com/user-attachments/assets/8a8ac0f7-c5f4-4386-abff-72614e8c0359" />
+
+Set Hostname
+
+<img width="379" height="122" alt="image" src="https://github.com/user-attachments/assets/dedfed70-bd51-4bb9-88ac-65361e87e606" />
+
+**Reboot**
+
+**Then Install Wazuh**
+
+<img width="999" height="597" alt="image" src="https://github.com/user-attachments/assets/327e935b-9b5e-4971-adc9-7d5e3e420b71" />
+
+## PTR Record Update
+
+Let's add in our Edge01 and FW-MGMT to our Reverse and Forward Lookup Zones
+
+**Bingo!!!**
+
+<img width="413" height="46" alt="image" src="https://github.com/user-attachments/assets/f6506ab0-4da1-4651-a49a-e409f04345d1" />
+
+Here is how our PTR Reords Should Look
+
+<img width="547" height="188" alt="image" src="https://github.com/user-attachments/assets/2c6d6e31-f6f8-4d98-8f8d-15c984d6ef61" />
+
+
+
 
 
 
