@@ -225,7 +225,9 @@ Put this into the netplan file
 
 **The webpage file**
 
-<img width="905" height="273" alt="{64D10B76-EBCB-4CF4-B4DD-4A831B967007}" src="https://github.com/user-attachments/assets/b23cb95a-bc60-48ec-a338-7b94a6663320" />
+<img width="1065" height="935" alt="image" src="https://github.com/user-attachments/assets/252fd7bf-3bba-42d8-889e-478ae08faf44" />
+
+**(There is more in this file)**
 
 Go back to **Edge01**
 
@@ -314,6 +316,80 @@ Go to **Server Manager** and **Add The Roles and Features** Below:
 Add This and the DSRM Password:
 
 <img width="945" height="476" alt="image" src="https://github.com/user-attachments/assets/d4a2a26f-c83e-44df-ba31-1f4ad5305f02" />
+
+**Check if Domain is Connected:**
+
+<img width="510" height="181" alt="image" src="https://github.com/user-attachments/assets/e001a44b-e785-44a2-847d-0c69a2551fcf" />
+
+**Good!**
+
+Go to Workstation 1 and Change the DNS to the MGMT02 IP 
+
+Then Join WKS01 to the Domain
+
+<img width="608" height="472" alt="image" src="https://github.com/user-attachments/assets/c085acfe-da65-4666-9744-9fb7c0f328ac" />
+
+## Setup Wazuh
+
+Network Device: 
+
+<img width="399" height="25" alt="image" src="https://github.com/user-attachments/assets/e4b4eeb8-da99-4636-b4a0-614284c710c7" />
+
+**Boot and Login**
+
+<img width="1059" height="426" alt="image" src="https://github.com/user-attachments/assets/993b3d27-53a0-4faa-be65-7491022944ef" />
+
+**Install Wazuh**
+
+<img width="1230" height="69" alt="image" src="https://github.com/user-attachments/assets/63a84921-6d75-41cf-a110-27cf00f372b1" />
+
+**Its Installed **
+
+**Save The User and Password:**
+
+<img width="466" height="43" alt="image" src="https://github.com/user-attachments/assets/7c70f11a-233e-4285-8df6-6f54dc01bfc2" />
+
+Login:
+
+<img width="812" height="580" alt="image" src="https://github.com/user-attachments/assets/bb1c452d-2954-4648-b188-3878ed9df60f" />
+
+Go Here
+
+<img width="469" height="325" alt="image" src="https://github.com/user-attachments/assets/dd9864bc-c954-4ef1-8b16-2428a19a7c20" />
+
+Then
+
+<img width="235" height="137" alt="image" src="https://github.com/user-attachments/assets/3e3d1432-190c-41e9-9ecb-885058de0270" />
+
+Then 
+
+<img width="659" height="622" alt="image" src="https://github.com/user-attachments/assets/b8c6c42f-db07-4ab9-ac4a-3cabd6ac23da" />
+
+Save this command 
+
+<img width="570" height="51" alt="image" src="https://github.com/user-attachments/assets/74e4d0e0-6b12-4cdf-975d-aaea444429ef" />
+
+## DNS MANAGER PSA
+
+<img width="446" height="119" alt="image" src="https://github.com/user-attachments/assets/6a92f451-6324-4675-99e0-2945cb460530" />
+
+## Wazuh Continue
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
