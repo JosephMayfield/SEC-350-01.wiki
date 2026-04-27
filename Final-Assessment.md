@@ -457,7 +457,7 @@ Remember this code:
 
 <img width="697" height="79" alt="image" src="https://github.com/user-attachments/assets/9795baca-8cbd-4a99-9907-87834f1c4e42" />
 
-**Run it on powershell**
+**Run it on powershell in wks01**
 
 <img width="842" height="86" alt="image" src="https://github.com/user-attachments/assets/ad29d6d3-894a-4abf-ad76-b807ab0fc765" />
 
@@ -466,6 +466,14 @@ Remember this code:
 <img width="145" height="46" alt="image" src="https://github.com/user-attachments/assets/3b0a56b4-4dd5-4dec-a756-1d3fa2c96815" />
 
 **Run it on Powershell**
+
+**Do the same thing but on Travler**
+
+<img width="856" height="234" alt="image" src="https://github.com/user-attachments/assets/a1c33cb2-dfb6-4aca-948d-72f8b60982fd" />
+
+**Do the same thing but on Mgmt02**
+
+
 
 
 
