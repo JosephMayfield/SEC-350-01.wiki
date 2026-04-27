@@ -505,6 +505,23 @@ Here is how our PTR Reords Should Look
 
 <img width="547" height="188" alt="image" src="https://github.com/user-attachments/assets/2c6d6e31-f6f8-4d98-8f8d-15c984d6ef61" />
 
+## Wazuh Attck
+
+Go to MGMT02 and try to SSH to MGMT01
+
+<img width="1006" height="857" alt="image" src="https://github.com/user-attachments/assets/e4122ce4-ccd4-4264-ba05-b16f6f8d657e" />
+
+Go to MGMT01 and Type this
+
+`sudo tail -20 /var/log/auth.log`
+
+<img width="1125" height="351" alt="image" src="https://github.com/user-attachments/assets/6955e07d-8eab-4669-82d9-0ce54e5765a9" />
+
+Go to the Wazuh Web Ui and Find This Attack
+
+Go to your MGMT01-Joseph Secuirty Events
+
+<img width="976" height="367" alt="image" src="https://github.com/user-attachments/assets/4c55fe0f-dc1a-445d-a4ff-8315dc785f48" />
 
 
 
